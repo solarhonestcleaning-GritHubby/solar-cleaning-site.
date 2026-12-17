@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar H. (Honest) Cleaning LLC | Las Vegas Valley Solar, Critter Guard & Exterior Maintenance</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            baby: {
+              50: '#F0F9FF',
+              100: '#E0F2FE',
+              200: '#BAE6FD',
+              300: '#7DD3FC',
+              400: '#38BDF8',
+              500: '#0EA5E9',
+              600: '#0284C7',
+              700: '#0369A1',
+              800: '#075985',
+              900: '#0C4A6E',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; color: #0F172A; background: #FFFFFF; }
+    h1, h2, h3, .font-display { font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif; letter-spacing: -0.02em; }
+    .view-section { display: none; }
+    .view-section.active { display: block; animation: fadeIn 0.22s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 9999px;
+      background: #BAE6FD;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #0284C7;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35);
+      cursor: pointer;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #0284C7;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.35);
+      cursor: pointer;
+    }
+    .nav-link.active {
+      color: #0284C7;
+      background-color: #E0F2FE;
+      font-weight: 600;
+    }
+    .ba-container { position: relative; overflow: hidden; user-select: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white text-slate-900 antialiased overflow-x-hidden">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-baby-900 text-baby-50 text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 font-medium">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-baby-300"></i>
+          North Las Vegas &bull; Las Vegas &bull; Summerlin &bull; Henderson
+        </span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-baby-200">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-baby-300"></i>
+          100% Chemical-Free Deionized Water &bull; Warranty-Safe
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="mailto:solarhonestcleaning@gmail.com" class="inline-flex items-center gap-1.5 hover:text-white transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-baby-300"></i>
+          solarhonestcleaning@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-baby-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3 gap-3">
+        <!-- Brand Logo + Las Vegas Valley Badge -->
+        <button type="button" data-nav="home" class="flex items-center gap-3 text-left group shrink-0">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-baby-400 to-baby-600 flex items-center justify-center shadow-sm group-hover:shadow-md transition">
+            <svg viewBox="0 0 40 40" class="w-7 h-7" fill="none" aria-hidden="true">
+              <circle cx="20" cy="11" r="5" fill="#FFFFFF" />
+              <path d="M20 2V4.5M28.5 5.5L26.7 7.3M32 11H29.5M11.5 5.5L13.3 7.3M8 11H10.5" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"/>
+              <path d="M7 22L11 33H29L33 22H7Z" fill="#FFFFFF" fill-opacity="0.95"/>
+              <path d="M13.5 22L15 33M20 22V33M26.5 22L25 33M9 27.5H31" stroke="#0284C7" stroke-width="1.6"/>
+              <path d="M31 15C31 15 34.5 18.2 34.5 20.5C34.5 22.4 32.9 24 31 24C29.1 24 27.5 22.4 27.5 20.5C27.5 18.2 31 15 31 15Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="1.4"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-slate-900 leading-none">Solar H. Cleaning</span>
+              <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-full bg-baby-100 text-baby-700 border border-baby-200">Las Vegas Valley</span>
+            </div>
+            <div class="text-[11px] text-slate-500 font-medium mt-0.5">Solar Honest Cleaning LLC &bull; solarhcleaning.com</div>
+          </div>
+        </button>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+          <button type="button" data-nav="home" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">Home</button>
+          <button type="button" data-nav="services" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">Services</button>
+          <button type="button" data-nav="quote" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">Instant Quote</button>
+          <button type="button" data-nav="areas" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">Service Areas</button>
+          <button type="button" data-nav="commercial" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">Commercial</button>
+          <button type="button" data-nav="gallery" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">Gallery</button>
+          <button type="button" data-nav="faq" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-baby-50 hover:text-baby-700 transition">FAQ</button>
+        </nav>
+
+        <!-- Header CTAs -->
+        <div class="hidden md:flex items-center gap-2 shrink-0">
+          <button type="button" data-action="goto-quote" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-baby-700 bg-baby-100 hover:bg-baby-200 border border-baby-200 transition">
+            Get a Quote
+          </button>
+          <button type="button" data-action="goto-booking" class="px-4 py-2 rounded-xl text-sm font-bold text-white bg-baby-600 hover:bg-baby-700 shadow-sm hover:shadow transition inline-flex items-center gap-1.5">
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            Book Now
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" id="mobileMenuBtn" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-baby-50 border border-slate-200" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t border-baby-100 space-y-1">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 mb-1 text-[11px] font-bold uppercase tracking-wider rounded-full bg-baby-100 text-baby-700">
+          Las Vegas Valley Local Specialists
+        </div>
+        <button type="button" data-nav="home" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">Home</button>
+        <button type="button" data-nav="services" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">Services</button>
+        <button type="button" data-nav="quote" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">Instant Quote Calculator</button>
+        <button type="button" data-nav="areas" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">Service Areas (LV / NLV / Summerlin / Henderson)</button>
+        <button type="button" data-nav="commercial" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">Commercial Property Management</button>
+        <button type="button" data-nav="gallery" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">Before &amp; After Gallery</button>
+        <button type="button" data-nav="faq" class="nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-baby-50">FAQ</button>
+        <div class="grid grid-cols-2 gap-2 pt-2">
+          <button type="button" data-action="goto-quote" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-baby-700 bg-baby-100 text-center">Get a Quote</button>
+          <button type="button" data-action="goto-booking" class="px-3 py-2.5 rounded-xl text-sm font-bold text-white bg-baby-600 text-center">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- ==================== VIEW: HOME ==================== -->
+    <section id="view-home" class="view-section active">
+      <!-- Hero -->
+      <div class="relative bg-gradient-to-b from-baby-50 via-baby-100/50 to-white border-b border-baby-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-baby-200 shadow-sm text-xs font-bold text-baby-700">
+                <span class="w-2 h-2 rounded-full bg-baby-500"></span>
+                North Las Vegas Based &bull; Serving the Entire Las Vegas Valley
+              </div>
+              <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.25rem] text-slate-900 leading-[1.08]">
+                Spotless Solar Panels. <span class="text-baby-600">Zero Pigeons.</span> Honest Pricing.
+              </h1>
+              <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                Chemical-free deionized solar panel cleaning, 8-inch PVC critter guard bird proofing, streak-free windows, and non-invasive drone roof inspections for homes and commercial properties across Las Vegas, North Las Vegas, Summerlin, and Henderson.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <button type="button" data-action="goto-quote" class="px-6 py-3.5 rounded-xl text-base font-bold text-white bg-baby-600 hover:bg-baby-700 shadow-md hover:shadow-lg transition inline-flex items-center gap-2">
+                  <i data-lucide="calculator" class="w-5 h-5"></i>
+                  Get a Quote in 30 Seconds
+                </button>
+                <button type="button" data-action="goto-booking" class="px-6 py-3.5 rounded-xl text-base font-bold text-baby-800 bg-baby-100 hover:bg-baby-200 border border-baby-300 transition inline-flex items-center gap-2">
+                  <i data-lucide="calendar" class="w-5 h-5"></i>
+                  Book Now
+                </button>
+              </div>
+              <!-- Trust Badges -->
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-3">
+                <div class="bg-white rounded-xl p-3 border border-baby-100 shadow-xs">
+                  <div class="text-xs font-bold text-baby-700 flex items-center gap-1.5">
+                    <i data-lucide="droplets" class="w-4 h-4 text-baby-500"></i> 100% Pure DI Water
+                  </div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">Zero harsh chemicals or residue</div>
+                </div>
+                <div class="bg-white rounded-xl p-3 border border-baby-100 shadow-xs">
+                  <div class="text-xs font-bold text-baby-700 flex items-center gap-1.5">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-baby-500"></i> Warranty-Safe
+                  </div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">Soft rotary brushes &amp; J-hooks</div>
+                </div>
+                <div class="bg-white rounded-xl p-3 border border-baby-100 shadow-xs col-span-2 sm:col-span-1">
+                  <div class="text-xs font-bold text-baby-700 flex items-center gap-1.5">
+                    <i data-lucide="star" class="w-4 h-4 text-amber-400 fill-amber-400"></i> 5.0 Valley Rated
+                  </div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">Honest upfront estimates</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-baby-100">
+                <img src="images/hero-solar-cleaning.jpg" alt="Solar H. Cleaning technician washing rooftop solar panels on a Las Vegas concrete tile roof" class="w-full h-auto object-cover" />
+                <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur rounded-2xl p-4 shadow-lg border border-baby-100 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-baby-600">Instant Transparent Pricing</div>
+                    <div class="text-sm font-bold text-slate-900">Solar Cleaning from $150 &bull; Critter Guard from $6/ft</div>
+                  </div>
+                  <button type="button" data-action="goto-quote" class="px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-baby-600 hover:bg-baby-700 transition">
+                    Calculate Yours &rarr;
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Services Overview -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-9">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Full-Service Exterior Care</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Core Las Vegas Valley Services</h2>
+          </div>
+          <button type="button" data-nav="services" class="text-sm font-bold text-baby-700 hover:text-baby-800 inline-flex items-center gap-1">
+            Explore all service pages <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Service 1 -->
+          <div class="bg-white rounded-2xl border border-baby-100 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
+            <img src="images/solar-before-after.jpg" alt="Before and after desert dust removal on solar panels" class="w-full h-44 object-cover" />
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-700 bg-baby-50 px-2.5 py-1 rounded-full w-fit mb-3">
+                From $150 (1-Story) / $175 (2-Story)
+              </div>
+              <h3 class="font-display font-bold text-xl text-slate-900">Chemical-Free Solar Panel Cleaning</h3>
+              <p class="text-sm text-slate-600 mt-2 flex-1">Rotary water-fed soft brushes and pure deionized water remove Las Vegas desert dust, pollen, and hard water buildup without voiding panel warranties.</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                <button type="button" data-open-service="solar" class="text-sm font-semibold text-baby-700 hover:text-baby-900">Service Details &rarr;</button>
+                <button type="button" data-quote-service="solar" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-baby-600 text-white hover:bg-baby-700">Get a Quote</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-white rounded-2xl border border-baby-100 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
+            <img src="images/critter-guard-mesh.jpg" alt="8-inch PVC-coated wire mesh critter guard installed with J-hooks" class="w-full h-44 object-cover" />
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-700 bg-baby-50 px-2.5 py-1 rounded-full w-fit mb-3">
+                $6/ft (1-Story) &bull; $8/ft (2-Story)
+              </div>
+              <h3 class="font-display font-bold text-xl text-slate-900">Pigeon Control &amp; Critter Guard</h3>
+              <p class="text-sm text-slate-600 mt-2 flex-1">Heavy-duty 8-inch PVC-coated wire mesh netting secured with non-penetrating J-hooks, stainless steel bird spikes, and bird scare reflectors.</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                <button type="button" data-open-service="critter" class="text-sm font-semibold text-baby-700 hover:text-baby-900">Service Details &rarr;</button>
+                <button type="button" data-quote-service="critter" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-baby-600 text-white hover:bg-baby-700">Get a Quote</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-white rounded-2xl border border-baby-100 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
+            <img src="images/window-cleaning.jpg" alt="Streak-free residential and commercial glass window cleaning" class="w-full h-44 object-cover" />
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-700 bg-baby-50 px-2.5 py-1 rounded-full w-fit mb-3">
+                $200 (1-Story) / $350 (2-Story)
+              </div>
+              <h3 class="font-display font-bold text-xl text-slate-900">Interior &amp; Exterior Window Cleaning</h3>
+              <p class="text-sm text-slate-600 mt-2 flex-1">Streak-free residential and commercial storefront glass cleaning that eliminates desert film and mineral spotting up to 2,000 sq ft (custom quotes above).</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                <button type="button" data-open-service="windows" class="text-sm font-semibold text-baby-700 hover:text-baby-900">Service Details &rarr;</button>
+                <button type="button" data-quote-service="windows" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-baby-600 text-white hover:bg-baby-700">Get a Quote</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-baby-50/70 rounded-2xl border border-baby-200 p-6 flex flex-col">
+            <div class="w-11 h-11 rounded-xl bg-white border border-baby-200 flex items-center justify-center text-baby-600 mb-4 shadow-xs">
+              <i data-lucide="scan-eye" class="w-6 h-6"></i>
+            </div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-700 bg-white px-2.5 py-1 rounded-full w-fit mb-2 border border-baby-200">
+              Add-On / Custom Quote
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">Non-Invasive Drone Roof Inspections</h3>
+            <p class="text-sm text-slate-600 mt-2 flex-1">Zero-foot-traffic aerial photo and 4K video inspections for fragile concrete tile roofs, cracked tiles, pigeon nesting checks, and solar array health.</p>
+            <div class="mt-5 pt-4 border-t border-baby-200/70 flex items-center justify-between gap-2">
+              <button type="button" data-open-service="drone" class="text-sm font-semibold text-baby-700 hover:text-baby-900">Service Details &rarr;</button>
+              <button type="button" data-quote-service="drone" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-baby-600 text-white hover:bg-baby-700">Add to Quote</button>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="bg-baby-50/70 rounded-2xl border border-baby-200 p-6 flex flex-col">
+            <div class="w-11 h-11 rounded-xl bg-white border border-baby-200 flex items-center justify-center text-baby-600 mb-4 shadow-xs">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-700 bg-white px-2.5 py-1 rounded-full w-fit mb-2 border border-baby-200">
+              Seasonal Custom Quote
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">Seasonal Holiday Lighting</h3>
+            <p class="text-sm text-slate-600 mt-2 flex-1">Safe, clean roofline holiday lighting installation and timely post-season takedown so you never have to climb a ladder in winter winds.</p>
+            <div class="mt-5 pt-4 border-t border-baby-200/70 flex items-center justify-between gap-2">
+              <button type="button" data-open-service="holiday" class="text-sm font-semibold text-baby-700 hover:text-baby-900">Service Details &rarr;</button>
+              <button type="button" data-quote-service="holiday" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-baby-600 text-white hover:bg-baby-700">Add to Quote</button>
+            </div>
+          </div>
+
+          <!-- Commercial Promo Card -->
+          <div class="bg-slate-900 text-white rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-300 bg-white/10 px-2.5 py-1 rounded-full w-fit mb-4">
+                B2B &amp; Property Managers
+              </div>
+              <h3 class="font-display font-bold text-xl">Commercial &amp; HOA Maintenance</h3>
+              <p class="text-sm text-slate-300 mt-2">Scheduled solar arrays, retail storefront glass, pigeon remediation, and aerial roof documentation across Las Vegas Valley portfolios.</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+              <button type="button" data-nav="commercial" class="text-sm font-bold text-baby-300 hover:text-white">Commercial Page &rarr;</button>
+              <button type="button" data-action="goto-quote" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-baby-500 text-white hover:bg-baby-400">Request Estimate</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step-by-Step Our Cleaning Process -->
+      <div class="bg-baby-50 border-y border-baby-100 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Honest Work, Documented Results</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Our 4-Step Cleaning Process</h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">Every residential and commercial visit follows a warranty-safe, zero-chemical protocol engineered for Nevada's desert dust and concrete tile roofs.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white rounded-2xl p-6 border border-baby-200/80 shadow-xs">
+              <div class="w-10 h-10 rounded-full bg-baby-600 text-white font-display font-extrabold flex items-center justify-center mb-4">01</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Safety &amp; Roof Pre-Check</h3>
+              <p class="text-sm text-slate-600 mt-2">We inspect panel glass, racking, concrete tiles, and under-panel gaps for pigeon nesting or debris—confirming your exact on-site price before work begins.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-baby-200/80 shadow-xs">
+              <div class="w-10 h-10 rounded-full bg-baby-600 text-white font-display font-extrabold flex items-center justify-center mb-4">02</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Deionized Water Filtration</h3>
+              <p class="text-sm text-slate-600 mt-2">Las Vegas tap water is loaded with hard minerals. We filter water to 0 PPM deionized purity so panels and windows dry completely spot-free with zero soap or chemicals.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-baby-200/80 shadow-xs">
+              <div class="w-10 h-10 rounded-full bg-baby-600 text-white font-display font-extrabold flex items-center justify-center mb-4">03</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Soft Rotary Brush Scrub</h3>
+              <p class="text-sm text-slate-600 mt-2">Our water-fed soft nylon rotary brushes lift baked-on desert dust, bird droppings, and spring pollen gently without scratching anti-reflective glass coatings.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-baby-200/80 shadow-xs">
+              <div class="w-10 h-10 rounded-full bg-baby-600 text-white font-display font-extrabold flex items-center justify-center mb-4">04</div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Photo Proof &amp; Walkthrough</h3>
+              <p class="text-sm text-slate-600 mt-2">You receive clear before-and-after photos of your array, critter guard perimeter, or roofline so you can verify every detail without stepping on a ladder.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Local Customer Reviews -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Trusted Across Clark County</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Verified Local Customer Reviews</h2>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-baby-50 border border-baby-200 text-sm font-bold text-slate-800">
+            <span class="text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 Average &bull; Las Vegas Valley
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-baby-100 text-baby-800">North Las Vegas</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Our 34 panels were caked in caliche dust after summer monsoons. Solar H. showed up on time, used pure deionized water, and sent before/after photos. Output jumped right back up."</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">ER</div>
+              <div>
+                <div class="text-xs font-bold text-slate-900">Elena R.</div>
+                <div class="text-[11px] text-slate-500">Solar Panel Cleaning &bull; Verified</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-baby-100 text-baby-800">Summerlin</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Pigeons took over under our two-story array. They cleared everything out, washed the roof, and installed the 8-inch black PVC mesh with J-hooks cleanly so it matches our tiles."</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">MT</div>
+              <div>
+                <div class="text-xs font-bold text-slate-900">Mark T.</div>
+                <div class="text-[11px] text-slate-500">Critter Guard &amp; Solar &bull; Verified</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-baby-100 text-baby-800">Henderson</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Booked exterior window cleaning and a drone roof check together using the instant quote calculator. Zero surprise fees, spotless glass, and the aerial roof photos saved us a tile repair."</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">DK</div>
+              <div>
+                <div class="text-xs font-bold text-slate-900">David K.</div>
+                <div class="text-[11px] text-slate-500">Windows &amp; Drone Inspection &bull; Verified</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-baby-100 text-baby-800">Las Vegas</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Honest pricing is right in their name. Another company quoted double to replace old sagging bird netting—Solar H. charged the flat $200 re-netting fee plus footage and did it right."</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">SM</div>
+              <div>
+                <div class="text-xs font-bold text-slate-900">Sandra M.</div>
+                <div class="text-[11px] text-slate-500">Critter Guard Re-Netting &bull; Verified</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Local Service Areas Quick Strip -->
+      <div class="bg-gradient-to-r from-baby-600 to-baby-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl">Local Service Areas Across Las Vegas Valley</h2>
+              <p class="text-baby-100 text-sm sm:text-base mt-1">Select your city for local service details, HOA-friendly scheduling, and instant quotes.</p>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <button type="button" data-open-area="north-las-vegas" class="px-4 py-2.5 rounded-xl bg-white text-baby-800 font-bold text-sm hover:bg-baby-50 transition">North Las Vegas (HQ)</button>
+              <button type="button" data-open-area="las-vegas" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-sm transition">Las Vegas</button>
+              <button type="button" data-open-area="summerlin" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-sm transition">Summerlin</button>
+              <button type="button" data-open-area="henderson" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-sm transition">Henderson</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: INSTANT QUOTE CALCULATOR (BOOKINGKOALA-STYLE 2-COLUMN) ==================== -->
+    <section id="view-quote" class="view-section bg-baby-50/60 py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-baby-100 text-baby-800 text-xs font-bold">
+              <i data-lucide="zap" class="w-3.5 h-3.5"></i> Real-Time Pricing &amp; Online Scheduling
+            </span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">Instant Quote Calculator &amp; Booking</h1>
+            <p class="text-slate-600 text-sm sm:text-base mt-1">Select your story height and services on the left—watch your itemized estimate update live on the right.</p>
+          </div>
+          <button type="button" id="resetQuoteBtn" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 bg-white border border-slate-200 hover:bg-slate-50 w-fit">
+            Reset Selections
+          </button>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-7 items-start">
+          <!-- LEFT COLUMN: Service Selections & Property Info -->
+          <div class="lg:col-span-7 space-y-5">
+
+            <!-- Step 1: Story Height & City -->
+            <div class="bg-white rounded-2xl p-6 border border-baby-200 shadow-xs">
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <h2 class="font-display font-bold text-lg text-slate-900 flex items-center gap-2">
+                  <span class="w-6 h-6 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">1</span>
+                  Property Height &amp; Location
+                </h2>
+                <span class="text-xs font-semibold text-baby-700 bg-baby-50 px-2.5 py-1 rounded-full">Updates all service rates</span>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Home / Building Stories</label>
+                  <div class="grid grid-cols-2 gap-2" role="group" aria-label="Story height toggle">
+                    <button type="button" id="storyBtn1" class="story-toggle py-3 px-4 rounded-xl border-2 text-sm font-bold transition flex items-center justify-center gap-2 border-baby-600 bg-baby-50 text-baby-800">
+                      <i data-lucide="home" class="w-4 h-4"></i> Single-Story
+                    </button>
+                    <button type="button" id="storyBtn2" class="story-toggle py-3 px-4 rounded-xl border-2 text-sm font-bold transition flex items-center justify-center gap-2 border-slate-200 bg-white text-slate-700 hover:border-baby-300">
+                      <i data-lucide="building-2" class="w-4 h-4"></i> Two-Story
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <label for="quoteCity" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Service Area City</label>
+                  <select id="quoteCity" class="w-full py-3 px-3.5 rounded-xl border-2 border-slate-200 focus:border-baby-500 focus:outline-none text-sm font-semibold bg-white">
+                    <option value="North Las Vegas">North Las Vegas</option>
+                    <option value="Las Vegas">Las Vegas</option>
+                    <option value="Summerlin">Summerlin</option>
+                    <option value="Henderson">Henderson</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Select Services -->
+            <div class="bg-white rounded-2xl p-6 border border-baby-200 shadow-xs space-y-4">
+              <h2 class="font-display font-bold text-lg text-slate-900 flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">2</span>
+                Choose Your Services
+              </h2>
+
+              <!-- SERVICE A: Solar Panel Cleaning -->
+              <div id="card-solar" class="rounded-2xl border-2 border-baby-500 bg-baby-50/40 p-4 sm:p-5 transition">
+                <label class="flex items-start justify-between gap-3 cursor-pointer">
+                  <div class="flex items-start gap-3">
+                    <input type="checkbox" id="chkSolar" checked class="mt-1 w-5 h-5 accent-baby-600 rounded cursor-pointer" />
+                    <div>
+                      <div class="font-display font-bold text-base text-slate-900">Chemical-Free Solar Panel Cleaning</div>
+                      <div class="text-xs text-slate-600 mt-0.5">Rotary soft brush + pure deionized water. $150 (1-story) / $175 (2-story) up to 50 panels; +$25 over 50 panels.</div>
+                    </div>
+                  </div>
+                  <div id="badgeSolarPrice" class="text-right font-display font-extrabold text-lg text-baby-700 shrink-0">$150</div>
+                </label>
+
+                <div id="optsSolar" class="mt-4 pt-4 border-t border-baby-200/80 space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <label for="solarPanelsRange" class="text-xs font-bold text-slate-700">Number of Solar Panels</label>
+                    <div class="flex items-center gap-2">
+                      <input type="number" id="solarPanelsNum" min="4" max="150" value="28" class="w-20 px-2.5 py-1 rounded-lg border border-baby-300 text-sm font-bold text-center bg-white" />
+                      <span class="text-xs font-semibold text-slate-500">panels</span>
+                    </div>
+                  </div>
+                  <input type="range" id="solarPanelsRange" min="4" max="100" value="28" class="w-full" />
+                  <div class="flex justify-between text-[11px] text-slate-500">
+                    <span>4 panels</span>
+                    <span>50 panels (base limit)</span>
+                    <span>100+ panels (+$25)</span>
+                  </div>
+                  <div id="solarOver50Notice" class="hidden text-xs font-bold text-baby-800 bg-baby-100 border border-baby-300 rounded-lg px-3 py-2 flex items-center gap-1.5">
+                    <i data-lucide="info" class="w-4 h-4 text-baby-600 shrink-0"></i>
+                    Large Array Tier Active: +$25 automatically added for arrays over 50 panels.
+                  </div>
+                </div>
+              </div>
+
+              <!-- SERVICE B: Critter Guard Bird Proofing -->
+              <div id="card-critter" class="rounded-2xl border-2 border-slate-200 bg-white p-4 sm:p-5 transition">
+                <label class="flex items-start justify-between gap-3 cursor-pointer">
+                  <div class="flex items-start gap-3">
+                    <input type="checkbox" id="chkCritter" class="mt-1 w-5 h-5 accent-baby-600 rounded cursor-pointer" />
+                    <div>
+                      <div class="font-display font-bold text-base text-slate-900">Critter Guard Bird Proofing (8" PVC Mesh)</div>
+                      <div class="text-xs text-slate-600 mt-0.5">$6/linear ft (1-story) or $8/linear ft (2-story) with J-hooks. Optional +$200 re-netting fee to remove old mesh.</div>
+                    </div>
+                  </div>
+                  <div id="badgeCritterPrice" class="text-right font-display font-extrabold text-lg text-slate-400 shrink-0">$480</div>
+                </label>
+
+                <div id="optsCritter" class="hidden mt-4 pt-4 border-t border-baby-200/80 space-y-4">
+                  <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                      <label for="critterFeetRange" class="text-xs font-bold text-slate-700">Estimated Array Perimeter (Linear Feet)</label>
+                      <div class="flex items-center gap-2">
+                        <input type="number" id="critterFeetNum" min="10" max="500" value="80" class="w-20 px-2.5 py-1 rounded-lg border border-baby-300 text-sm font-bold text-center bg-white" />
+                        <span class="text-xs font-semibold text-slate-500">lin. ft</span>
+                      </div>
+                    </div>
+                    <input type="range" id="critterFeetRange" min="10" max="300" step="5" value="80" class="w-full" />
+                    <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                      <span>10 ft</span>
+                      <span id="critterRateHint">$6 / linear ft (Single-Story)</span>
+                      <span>300 ft</span>
+                    </div>
+                  </div>
+                  <label class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-baby-200 cursor-pointer">
+                    <div class="flex items-center gap-2.5">
+                      <input type="checkbox" id="chkRenetting" class="w-4 h-4 accent-baby-600 rounded cursor-pointer" />
+                      <div>
+                        <div class="text-xs font-bold text-slate-900">Existing Mesh Removal / Re-Netting Fee</div>
+                        <div class="text-[11px] text-slate-500">Check if old or damaged bird netting must be removed first</div>
+                      </div>
+                    </div>
+                    <span class="text-xs font-extrabold text-baby-700 shrink-0">+$200</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- SERVICE C: Exterior Window Cleaning -->
+              <div id="card-windows" class="rounded-2xl border-2 border-slate-200 bg-white p-4 sm:p-5 transition">
+                <label class="flex items-start justify-between gap-3 cursor-pointer">
+                  <div class="flex items-start gap-3">
+                    <input type="checkbox" id="chkWindows" class="mt-1 w-5 h-5 accent-baby-600 rounded cursor-pointer" />
+                    <div>
+                      <div class="font-display font-bold text-base text-slate-900">Exterior Window Cleaning</div>
+                      <div class="text-xs text-slate-600 mt-0.5">$200 (1-story) / $350 (2-story) up to 2,000 sq ft. Custom quote note shown above 2,000 sq ft.</div>
+                    </div>
+                  </div>
+                  <div id="badgeWindowsPrice" class="text-right font-display font-extrabold text-lg text-slate-400 shrink-0">$200</div>
+                </label>
+
+                <div id="optsWindows" class="hidden mt-4 pt-4 border-t border-baby-200/80 space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <label for="windowSqftRange" class="text-xs font-bold text-slate-700">Home / Property Square Footage</label>
+                    <div class="flex items-center gap-2">
+                      <input type="number" id="windowSqftNum" min="600" max="8000" step="100" value="1800" class="w-24 px-2.5 py-1 rounded-lg border border-baby-300 text-sm font-bold text-center bg-white" />
+                      <span class="text-xs font-semibold text-slate-500">sq ft</span>
+                    </div>
+                  </div>
+                  <input type="range" id="windowSqftRange" min="800" max="4500" step="100" value="1800" class="w-full" />
+                  <div class="flex justify-between text-[11px] text-slate-500">
+                    <span>800 sq ft</span>
+                    <span>2,000 sq ft (standard cap)</span>
+                    <span>4,500+ sq ft (Custom Quote)</span>
+                  </div>
+                  <div id="windowsCustomNotice" class="hidden text-xs font-bold text-amber-800 bg-amber-50 border border-amber-300 rounded-lg px-3 py-2 flex items-center gap-1.5">
+                    <i data-lucide="alert-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                    Property exceeds 2,000 sq ft — custom window quote will be confirmed on-site (base rate noted in summary).
+                  </div>
+                  <label class="flex items-center gap-2.5 pt-1 cursor-pointer">
+                    <input type="checkbox" id="chkInteriorWindows" class="w-4 h-4 accent-baby-600 rounded cursor-pointer" />
+                    <span class="text-xs font-semibold text-slate-700">Also request Interior Window Cleaning (Custom Quote Add-On)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- SERVICE D & E: Add-On / Custom Quote Options -->
+              <div class="grid sm:grid-cols-2 gap-3.5">
+                <label id="card-drone" class="rounded-2xl border-2 border-slate-200 bg-white p-4 cursor-pointer transition flex flex-col justify-between gap-2">
+                  <div class="flex items-start gap-2.5">
+                    <input type="checkbox" id="chkDrone" class="mt-0.5 w-5 h-5 accent-baby-600 rounded cursor-pointer" />
+                    <div>
+                      <div class="font-display font-bold text-sm text-slate-900">Non-Invasive Drone Roof Inspection</div>
+                      <div class="text-xs text-slate-500 mt-0.5">Aerial photo/video check for concrete tiles &amp; solar arrays.</div>
+                    </div>
+                  </div>
+                  <div class="text-xs font-bold text-baby-700 pl-7">Custom Quote Add-On</div>
+                </label>
+
+                <label id="card-holiday" class="rounded-2xl border-2 border-slate-200 bg-white p-4 cursor-pointer transition flex flex-col justify-between gap-2">
+                  <div class="flex items-start gap-2.5">
+                    <input type="checkbox" id="chkHoliday" class="mt-0.5 w-5 h-5 accent-baby-600 rounded cursor-pointer" />
+                    <div>
+                      <div class="font-display font-bold text-sm text-slate-900">Seasonal Holiday Lighting</div>
+                      <div class="text-xs text-slate-500 mt-0.5">Roofline holiday light installation &amp; post-season removal.</div>
+                    </div>
+                  </div>
+                  <div class="text-xs font-bold text-baby-700 pl-7">Custom Quote Add-On</div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3: Contact & Property Details -->
+            <div class="bg-white rounded-2xl p-6 border border-baby-200 shadow-xs space-y-4">
+              <h2 class="font-display font-bold text-lg text-slate-900 flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-baby-600 text-white text-xs font-bold flex items-center justify-center">3</span>
+                Your Contact &amp; Property Details
+              </h2>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="custName" class="block text-xs font-bold text-slate-600 mb-1">Full Name *</label>
+                  <input type="text" id="custName" placeholder="e.g., Alex Rivera" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-baby-500 focus:outline-none text-sm" />
+                </div>
+                <div>
+                  <label for="custPhone" class="block text-xs font-bold text-slate-600 mb-1">Mobile Phone *</label>
+                  <input type="tel" id="custPhone" placeholder="(702) 555-0199" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-baby-500 focus:outline-none text-sm" />
+                </div>
+                <div>
+                  <label for="custEmail" class="block text-xs font-bold text-slate-600 mb-1">Email Address *</label>
+                  <input type="email" id="custEmail" placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-baby-500 focus:outline-none text-sm" />
+                </div>
+                <div>
+                  <label for="custAddress" class="block text-xs font-bold text-slate-600 mb-1">Street Address *</label>
+                  <input type="text" id="custAddress" placeholder="Street address &amp; ZIP" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-baby-500 focus:outline-none text-sm" />
+                </div>
+              </div>
+              <div>
+                <label for="custNotes" class="block text-xs font-bold text-slate-600 mb-1">Gate Code, Roof Notes, or Special Requests</label>
+                <textarea id="custNotes" rows="2" placeholder="Optional: HOA gate code, pigeon activity location, steep roof notes..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-baby-500 focus:outline-none text-sm"></textarea>
+              </div>
+              <div id="formErrorBanner" class="hidden text-xs font-bold text-red-700 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5"></div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Sticky Live Itemized Price Summary & Google Calendar Slots -->
+          <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
+            <div class="bg-white rounded-3xl border-2 border-baby-200 shadow-lg overflow-hidden">
+              <!-- Summary Header -->
+              <div class="bg-gradient-to-r from-baby-600 to-baby-500 text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-baby-100">Live Instant Estimate</div>
+                  <div id="summaryHeaderMeta" class="font-display font-extrabold text-lg">Single-Story &bull; North Las Vegas</div>
+                </div>
+                <i data-lucide="receipt" class="w-6 h-6 text-baby-100"></i>
+              </div>
+
+              <!-- Live Itemized List -->
+              <div class="p-6 space-y-5">
+                <div id="itemizedList" class="space-y-3 text-sm"></div>
+
+                <!-- Estimated Total Box -->
+                <div class="rounded-2xl bg-baby-50 border border-baby-200 p-4">
+                  <div class="flex items-baseline justify-between gap-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-600">Estimated Total</span>
+                    <div class="text-right">
+                      <span id="totalEstimateDisplay" class="font-display font-extrabold text-3xl text-baby-800">$150</span>
+                      <div id="customQuoteTag" class="hidden text-[11px] font-bold text-amber-700 mt-0.5">+ Custom Quote Items Included</div>
+                    </div>
+                  </div>
+                  <p class="text-[11px] font-semibold text-slate-600 mt-2.5 pt-2.5 border-t border-baby-200/80 flex items-center gap-1.5">
+                    <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-baby-600 shrink-0"></i>
+                    Final price confirmed on-site prior to work.
+                  </p>
+                </div>
+
+                <!-- Google Calendar Booking Slots -->
+                <div id="bookingCalendarBlock" class="pt-1 space-y-3">
+                  <div class="flex items-center justify-between">
+                    <h3 class="font-display font-bold text-sm text-slate-900 flex items-center gap-1.5">
+                      <i data-lucide="calendar-days" class="w-4 h-4 text-baby-600"></i>
+                      Select Google Calendar Slot
+                    </h3>
+                    <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Live Availability</span>
+                  </div>
+
+                  <!-- Date Strip -->
+                  <div id="calendarDateStrip" class="grid grid-cols-4 sm:grid-cols-5 gap-1.5"></div>
+
+                  <!-- Time Slots -->
+                  <div id="calendarTimeSlots" class="grid grid-cols-2 gap-2"></div>
+
+                  <div id="selectedSlotBanner" class="text-xs font-semibold text-baby-800 bg-baby-50 rounded-xl px-3 py-2 border border-baby-200 flex items-center gap-2">
+                    <i data-lucide="clock" class="w-4 h-4 text-baby-600 shrink-0"></i>
+                    <span id="selectedSlotText">Selected: Tomorrow, 8:00 AM – 10:00 AM</span>
+                  </div>
+                </div>
+
+                <!-- Submit CTA -->
+                <button type="button" id="submitBookingBtn" class="w-full py-3.5 px-5 rounded-xl text-base font-extrabold text-white bg-baby-600 hover:bg-baby-700 shadow-md hover:shadow-lg transition flex items-center justify-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Book Now &amp; Send Quote
+                </button>
+                <p class="text-[11px] text-center text-slate-500">
+                  Instant confirmation routed to <span class="font-semibold text-slate-700">solarhonestcleaning@gmail.com</span>. No credit card required today.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: DEDICATED SERVICE PAGES ==================== -->
+    <section id="view-services" class="view-section py-12 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Dedicated Service Specifications</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Exterior Maintenance Services</h1>
+          <p class="text-slate-600 mt-2">Select any service below to view our equipment, warranty-safe process, pricing structure, and instant quote options.</p>
+        </div>
+
+        <!-- Service Tabs -->
+        <div class="flex flex-wrap gap-2 mb-8" role="tablist">
+          <button type="button" data-service-tab="solar" class="service-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Solar Panel Cleaning</button>
+          <button type="button" data-service-tab="critter" class="service-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Critter Guard &amp; Pigeons</button>
+          <button type="button" data-service-tab="windows" class="service-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Window Cleaning</button>
+          <button type="button" data-service-tab="drone" class="service-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Drone Roof Inspections</button>
+          <button type="button" data-service-tab="holiday" class="service-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Holiday Lighting</button>
+        </div>
+
+        <!-- Dynamic Service Detail Panel -->
+        <div id="serviceDetailContainer"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: LOCAL SEO LANDING PAGES (SERVICE AREAS) ==================== -->
+    <section id="view-areas" class="view-section py-12 bg-baby-50/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Local SEO Service Landing Pages</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Las Vegas Valley Service Areas</h1>
+          <p class="text-slate-600 mt-2">Based in North Las Vegas with fast local dispatch across Clark County. Choose your city below.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-8">
+          <button type="button" data-area-tab="north-las-vegas" class="area-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">North Las Vegas</button>
+          <button type="button" data-area-tab="las-vegas" class="area-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Las Vegas</button>
+          <button type="button" data-area-tab="summerlin" class="area-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Summerlin</button>
+          <button type="button" data-area-tab="henderson" class="area-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition">Henderson</button>
+        </div>
+
+        <div id="areaDetailContainer"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: COMMERCIAL PROPERTY MANAGEMENT ==================== -->
+    <section id="view-commercial" class="view-section py-12 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-baby-100 text-baby-800 text-xs font-bold">
+              Commercial &amp; HOA Property Management
+            </span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 leading-tight">
+              Reliable Exterior Maintenance for Las Vegas Valley Commercial Portfolios
+            </h1>
+            <p class="text-slate-600 leading-relaxed">
+              Solar H. (Honest) Cleaning LLC partners with commercial property managers, HOA boards, retail centers, industrial warehouses, and multi-family communities across North Las Vegas, Las Vegas, Summerlin, and Henderson.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-baby-50 border border-baby-200">
+                <i data-lucide="sun" class="w-6 h-6 text-baby-600 mb-2"></i>
+                <h3 class="font-display font-bold text-base text-slate-900">Commercial Solar Arrays</h3>
+                <p class="text-xs text-slate-600 mt-1">Scheduled bi-annual or quarterly deionized washes for carport canopies, flat-roof commercial arrays, and HOA clubhouses.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-baby-50 border border-baby-200">
+                <i data-lucide="building" class="w-6 h-6 text-baby-600 mb-2"></i>
+                <h3 class="font-display font-bold text-base text-slate-900">Storefront &amp; Glass Maintenance</h3>
+                <p class="text-xs text-slate-600 mt-1">Streak-free exterior and interior glass cleaning for retail plazas, office suites, medical buildings, and lobbies.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-baby-50 border border-baby-200">
+                <i data-lucide="shield" class="w-6 h-6 text-baby-600 mb-2"></i>
+                <h3 class="font-display font-bold text-base text-slate-900">Bird Proofing &amp; Remediation</h3>
+                <p class="text-xs text-slate-600 mt-1">Commercial 8-inch PVC mesh, stainless steel spikes, and bird scare reflectors to protect signage, ledges, and rooftop units.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-baby-50 border border-baby-200">
+                <i data-lucide="camera" class="w-6 h-6 text-baby-600 mb-2"></i>
+                <h3 class="font-display font-bold text-base text-slate-900">Drone Roof Documentation</h3>
+                <p class="text-xs text-slate-600 mt-1">Non-invasive aerial photo and video inspection packets for capital reserve planning, storm claims, and vendor audits.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button type="button" data-action="goto-quote" class="px-5 py-3 rounded-xl text-sm font-bold bg-baby-600 text-white hover:bg-baby-700 transition">Get a Quote</button>
+              <button type="button" data-action="goto-booking" class="px-5 py-3 rounded-xl text-sm font-bold bg-baby-100 text-baby-800 hover:bg-baby-200 transition">Book Site Walk</button>
+            </div>
+          </div>
+
+          <!-- Commercial Proposal Form -->
+          <div class="lg:col-span-5 bg-baby-50 rounded-3xl p-6 sm:p-7 border border-baby-200 shadow-sm">
+            <h2 class="font-display font-extrabold text-xl text-slate-900">Request a Commercial Proposal</h2>
+            <p class="text-xs text-slate-600 mt-1 mb-5">Direct routing to <span class="font-semibold">solarhonestcleaning@gmail.com</span> for fast portfolio pricing.</p>
+            <form id="commercialForm" class="space-y-3.5">
+              <div>
+                <label for="commCompany" class="block text-xs font-bold text-slate-700 mb-1">Company / HOA Name *</label>
+                <input type="text" id="commCompany" required placeholder="e.g., Desert Ridge Property Group" class="w-full px-3.5 py-2.5 rounded-xl border border-baby-200 bg-white text-sm" />
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label for="commContact" class="block text-xs font-bold text-slate-700 mb-1">Contact Name *</label>
+                  <input type="text" id="commContact" required placeholder="Full name" class="w-full px-3.5 py-2.5 rounded-xl border border-baby-200 bg-white text-sm" />
+                </div>
+                <div>
+                  <label for="commEmail" class="block text-xs font-bold text-slate-700 mb-1">Work Email *</label>
+                  <input type="email" id="commEmail" required placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-baby-200 bg-white text-sm" />
+                </div>
+              </div>
+              <div>
+                <label for="commScope" class="block text-xs font-bold text-slate-700 mb-1">Primary Service Needed</label>
+                <select id="commScope" class="w-full px-3.5 py-2.5 rounded-xl border border-baby-200 bg-white text-sm font-medium">
+                  <option>Commercial Solar Array Cleaning</option>
+                  <option>Multi-Unit Pigeon Control / Critter Guard</option>
+                  <option>Commercial Storefront Window Cleaning</option>
+                  <option>Drone Roof Inspection Packet</option>
+                  <option>Full Quarterly Exterior Maintenance Plan</option>
+                </select>
+              </div>
+              <div>
+                <label for="commDetails" class="block text-xs font-bold text-slate-700 mb-1">Property Count / Notes</label>
+                <textarea id="commDetails" rows="3" placeholder="Location(s), approximate panel count or sq ft, desired cadence..." class="w-full px-3.5 py-2.5 rounded-xl border border-baby-200 bg-white text-sm"></textarea>
+              </div>
+              <button type="submit" class="w-full py-3 rounded-xl bg-baby-600 hover:bg-baby-700 text-white font-bold text-sm shadow transition">
+                Submit Commercial Inquiry
+              </button>
+              <div id="commSuccessMsg" class="hidden text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl p-3"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: BEFORE & AFTER GALLERY ==================== -->
+    <section id="view-gallery" class="view-section py-12 bg-baby-50/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Real Desert Transformations</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Before &amp; After Project Gallery</h1>
+            <p class="text-slate-600 mt-1">See how deionized water, soft rotary brushes, and 8-inch PVC critter guard protect Las Vegas Valley properties.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-gallery-filter="all" class="gal-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-baby-600 text-white">All Projects</button>
+            <button type="button" data-gallery-filter="solar" class="gal-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200">Solar Cleaning</button>
+            <button type="button" data-gallery-filter="critter" class="gal-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200">Critter Guard</button>
+            <button type="button" data-gallery-filter="windows" class="gal-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200">Windows</button>
+          </div>
+        </div>
+
+        <div id="galleryGrid" class="grid md:grid-cols-2 gap-6"></div>
+
+        <div class="mt-10 bg-white rounded-2xl p-6 border border-baby-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <h3 class="font-display font-bold text-lg text-slate-900">Want results like these on your roof or windows?</h3>
+            <p class="text-sm text-slate-600">Use our instant quote calculator to lock in your estimate and pick a Google Calendar slot.</p>
+          </div>
+          <div class="flex items-center gap-2.5 shrink-0">
+            <button type="button" data-action="goto-quote" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-baby-100 text-baby-800 hover:bg-baby-200">Get a Quote</button>
+            <button type="button" data-action="goto-booking" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-baby-600 text-white hover:bg-baby-700">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: FAQ ==================== -->
+    <section id="view-faq" class="view-section py-12 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-baby-600">Honest Answers for Homeowners</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Frequently Asked Questions</h1>
+          <p class="text-slate-600 mt-2">Everything you need to know about Las Vegas desert dust, pigeon nesting under solar panels, deionized water, and our pricing.</p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-2 mb-7">
+          <button type="button" data-faq-filter="all" class="faq-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-baby-600 text-white">All Topics</button>
+          <button type="button" data-faq-filter="dust" class="faq-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-baby-50 text-baby-800 border border-baby-200">Desert Dust &amp; Solar</button>
+          <button type="button" data-faq-filter="pigeons" class="faq-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-baby-50 text-baby-800 border border-baby-200">Pigeon Nesting &amp; Critter Guard</button>
+          <button type="button" data-faq-filter="pricing" class="faq-filter px-3.5 py-2 rounded-xl text-xs font-bold bg-baby-50 text-baby-800 border border-baby-200">Pricing &amp; Booking</button>
+        </div>
+
+        <div id="faqList" class="space-y-3"></div>
+
+        <div class="mt-10 bg-baby-50 rounded-2xl p-6 border border-baby-200 text-center space-y-3">
+          <h3 class="font-display font-bold text-lg text-slate-900">Ready for an exact estimate?</h3>
+          <p class="text-sm text-slate-600">Calculate your price in seconds or email us at <a href="mailto:solarhonestcleaning@gmail.com" class="font-bold text-baby-700 underline">solarhonestcleaning@gmail.com</a>.</p>
+          <div class="flex justify-center gap-3 pt-1">
+            <button type="button" data-action="goto-quote" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-baby-600 text-white hover:bg-baby-700">Get a Quote</button>
+            <button type="button" data-action="goto-booking" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-baby-800 border border-baby-300 hover:bg-baby-100">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <div class="font-display font-extrabold text-lg text-white">Solar H. (Honest) Cleaning LLC</div>
+          <p class="text-xs text-baby-300 font-semibold mt-0.5">Las Vegas Valley Exterior Maintenance</p>
+          <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+            Based in North Las Vegas, NV. Chemical-free deionized solar panel cleaning, 8-inch PVC critter guard bird proofing, streak-free windows, drone roof inspections, and seasonal holiday lighting.
+          </p>
+        </div>
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-white mb-3">Core Services</div>
+          <ul class="space-y-2 text-xs">
+            <li><button type="button" data-open-service="solar" class="hover:text-baby-300">Solar Panel Cleaning</button></li>
+            <li><button type="button" data-open-service="critter" class="hover:text-baby-300">Pigeon Control &amp; Critter Guard</button></li>
+            <li><button type="button" data-open-service="windows" class="hover:text-baby-300">Interior &amp; Exterior Windows</button></li>
+            <li><button type="button" data-open-service="drone" class="hover:text-baby-300">Drone Roof Inspections</button></li>
+            <li><button type="button" data-open-service="holiday" class="hover:text-baby-300">Seasonal Holiday Lighting</button></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-white mb-3">Service Areas</div>
+          <ul class="space-y-2 text-xs">
+            <li><button type="button" data-open-area="north-las-vegas" class="hover:text-baby-300">North Las Vegas (HQ)</button></li>
+            <li><button type="button" data-open-area="las-vegas" class="hover:text-baby-300">Las Vegas</button></li>
+            <li><button type="button" data-open-area="summerlin" class="hover:text-baby-300">Summerlin</button></li>
+            <li><button type="button" data-open-area="henderson" class="hover:text-baby-300">Henderson</button></li>
+            <li><button type="button" data-nav="commercial" class="hover:text-baby-300">Commercial Property Management</button></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-white mb-3">Quotes &amp; Scheduling</div>
+          <p class="text-xs text-slate-400 mb-3">Email: <a href="mailto:solarhonestcleaning@gmail.com" class="text-baby-300 hover:underline">solarhonestcleaning@gmail.com</a></p>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-action="goto-quote" class="px-3.5 py-2 rounded-lg text-xs font-bold bg-baby-600 text-white hover:bg-baby-500">Get a Quote</button>
+            <button type="button" data-action="goto-booking" class="px-3.5 py-2 rounded-lg text-xs font-bold bg-white/10 text-white hover:bg-white/20">Book Now</button>
+          </div>
+          <p class="text-[11px] text-slate-500 mt-3">Final price confirmed on-site prior to work.</p>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+        <span>&copy; 2026 Solar H. (Honest) Cleaning LLC &bull; solarhcleaning.com</span>
+        <span>North Las Vegas, Nevada</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Confirmation Modal -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-baby-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-baby-600 to-baby-500 px-6 py-5 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-white"></i>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-lg leading-tight">Quote &amp; Booking Ready!</h3>
+            <p class="text-xs text-baby-100">Routed to solarhonestcleaning@gmail.com</p>
+          </div>
+        </div>
+        <button type="button" id="closeModalBtn" class="p-1.5 rounded-lg hover:bg-white/20 text-white" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <div id="modalSummaryContent" class="bg-baby-50 rounded-2xl p-4 border border-baby-200 text-xs text-slate-700 space-y-1.5 max-h-60 overflow-y-auto"></div>
+        <p class="text-[11px] text-slate-500 flex items-center gap-1.5">
+          <i data-lucide="info" class="w-3.5 h-3.5 text-baby-600 shrink-0"></i>
+          Final price confirmed on-site prior to work. Click below to dispatch your email confirmation or save your Google Calendar appointment.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-2.5">
+          <a id="modalMailtoBtn" href="mailto:solarhonestcleaning@gmail.com" class="py-2.5 px-4 rounded-xl bg-baby-600 hover:bg-baby-700 text-white text-xs font-bold text-center inline-flex items-center justify-center gap-1.5">
+            <i data-lucide="mail" class="w-4 h-4"></i> Send Email Confirmation
+          </a>
+          <a id="modalGcalBtn" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-4 rounded-xl bg-baby-100 hover:bg-baby-200 text-baby-800 text-xs font-bold text-center inline-flex items-center justify-center gap-1.5">
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i> Add to Google Calendar
+          </a>
+        </div>
+        <button type="button" id="copyQuoteBtn" class="w-full py-2 px-4 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-slate-700">
+          Copy Quote Summary to Clipboard
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-slate-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg"></div>
+
+  <script>
+    // ==================== PYTHON BACKEND CONFIG ====================
+    // While testing on your PC, keep http://127.0.0.1:5000/api/quote
+    // When you deploy Python to Render/PythonAnywhere, swap this 1 URL:
+    const PYTHON_API_URL = "http://127.0.0.1:5000/api/quote";
+
+    // ==================== DATA & STATE ====================
+    const state = {
+      currentView: 'home',
+      activeServiceTab: 'solar',
+      activeAreaTab: 'north-las-vegas',
+      galleryFilter: 'all',
+      faqFilter: 'all',
+      // Quote Calculator State
+      stories: 1, // 1 or 2
+      city: 'North Las Vegas',
+      solar: { enabled: true, panels: 28 },
+      critter: { enabled: false, feet: 80, renetting: false },
+      windows: { enabled: false, sqft: 1800, interior: false },
+      drone: { enabled: false },
+      holiday: { enabled: false },
+      selectedDateIdx: 0,
+      selectedSlot: '8:00 AM – 10:00 AM'
+    };
+
+    const SERVICES_DATA = {
+      solar: {
+        title: 'Chemical-Free Solar Panel Cleaning',
+        badge: 'From $150 (1-Story) / $175 (2-Story)',
+        img: 'images/solar-before-after.jpg',
+        summary: 'Desert dust, construction silt, pollen, and baked-on pigeon droppings can cut Las Vegas solar production significantly. We clean every panel using rotary water-fed soft brushes and 100% pure deionized water—zero soaps, zero abrasives, and zero risk to manufacturer warranties.',
+        bullets: [
+          'Rotary water-fed soft nylon brushes safe for anti-reflective solar glass',
+          '0 PPM pure deionized water prevents Nevada hard-water mineral spotting',
+          'Pricing: $150 single-story / $175 two-story up to 50 panels (+$25 over 50 panels)',
+          'Before-and-after photo verification included on every job'
+        ]
+      },
+      critter: {
+        title: 'Pigeon Control & Critter Guard Bird Proofing',
+        badge: '$6/ft (1-Story) • $8/ft (2-Story)',
+        img: 'images/critter-guard-mesh.jpg',
+        summary: 'Pigeons love the cool shade beneath rooftop solar panels—bringing acidic droppings, chewed wiring, foul odors, and noise. Our perimeter barrier seals the entire array cleanly without drilling a single hole into your panels or roof.',
+        bullets: [
+          'Heavy-duty 8-inch black PVC-coated welded wire mesh netting',
+          'Secured with non-penetrating stainless steel J-hooks (warranty-safe)',
+          'Stainless steel bird spikes and bird scare reflectors for ledges & ridges',
+          'Transparent pricing: $6/lin. ft (1-story) or $8/lin. ft (2-story); +$200 re-netting fee if removing old mesh'
+        ]
+      },
+      windows: {
+        title: 'Interior & Exterior Window Cleaning',
+        badge: '$200 (1-Story) / $350 (2-Story) up to 2,000 sq ft',
+        img: 'images/window-cleaning.jpg',
+        summary: 'Restore crystal-clear mountain and valley views with streak-free residential and commercial storefront glass cleaning. Our pure-water poles and detail squeegee work remove stubborn desert film without leaving sticky soap residue.',
+        bullets: [
+          'Exterior window cleaning: $200 single-story / $350 two-story (up to 2,000 sq ft)',
+          'Custom quotes provided for larger estates above 2,000 sq ft and interior glass',
+          'Ideal for residential homes, HOA clubhouses, and commercial storefronts',
+          'Screen rinse and sill wipe-down available on-site'
+        ]
+      },
+      drone: {
+        title: 'Non-Invasive Drone Roof Inspections',
+        badge: 'Add-On / Custom Quote',
+        img: 'images/hero-solar-cleaning.jpg',
+        summary: 'Walking on aging Las Vegas concrete tile roofs can crack brittle tiles. Our non-invasive aerial drone inspections capture crisp high-resolution photos and video of your entire roofline, flashing, valleys, and solar array—with zero foot traffic.',
+        bullets: [
+          'Safe aerial photo & video inspections for concrete tile roofs and solar arrays',
+          'Identify slipped or cracked tiles, monsoon wind damage, and hidden pigeon nests',
+          'Great standalone checkup or bundled add-on with solar cleaning',
+          'Digital photo/video delivery directly to your inbox'
+        ]
+      },
+      holiday: {
+        title: 'Seasonal Holiday Lighting',
+        badge: 'Installation & Removal • Custom Quote',
+        img: 'images/window-cleaning.jpg',
+        summary: 'Enjoy a bright, cleanly lined holiday display without risking a fall on two-story desert rooflines. We handle safe roofline installation and prompt post-season removal across Las Vegas Valley.',
+        bullets: [
+          'Clean roofline installation for single-story and two-story homes',
+          'Safe clips that protect stucco, fascia, and concrete roof tiles',
+          'Post-season takedown and neat storage prep included',
+          'Selectable custom-quote add-on in our Instant Quote Calculator'
+        ]
+      }
+    };
+
+    const AREAS_DATA = {
+      'north-las-vegas': {
+        city: 'North Las Vegas',
+        tag: 'Company Headquarters & Same-Week Dispatch',
+        headline: 'Solar Panel Cleaning & Pigeon Proofing in North Las Vegas, NV',
+        intro: 'As a North Las Vegas–based LLC, Solar H. (Honest) Cleaning provides our fastest response times for Aliante, Eldorado, Centennial, and Craig Ranch homeowners and commercial properties.',
+        highlights: [
+          'Heavy open-desert construction dust removal with 0 PPM deionized water',
+          'Rapid pigeon nest clearing and 8-inch PVC critter guard installations',
+          'Residential exterior window cleaning and non-invasive concrete tile drone checks',
+          'Commercial warehouse & retail plaza maintenance along I-15 and Craig Rd'
+        ]
+      },
+      'las-vegas': {
+        city: 'Las Vegas',
+        tag: 'Central, Northwest & Southwest Valley',
+        headline: 'Las Vegas Solar Cleaning, Window Washing & Bird Proofing',
+        intro: 'Serving neighborhoods across Northwest Las Vegas, Centennial Hills, Spring Valley, and Enterprise with warranty-safe solar maintenance and streak-free storefront glass cleaning.',
+        highlights: [
+          'Chemical-free rotary brush solar cleaning starting at $150 (1-story)',
+          'Non-penetrating J-hook critter guard built for Las Vegas wind gusts',
+          'Commercial storefront and office glass packages across the metro corridor',
+          'Online Google Calendar slot booking with instant itemized quotes'
+        ]
+      },
+      'summerlin': {
+        city: 'Summerlin',
+        tag: 'HOA-Compliant & Red Rock Wind Dust Care',
+        headline: 'Summerlin Solar Panel Cleaning & Concrete Tile Roof Care',
+        intro: 'Red Rock canyon winds sweep fine desert silt across Summerlin roofs year-round. Our low-profile black PVC critter guard and zero-foot-traffic drone inspections keep your home HOA-compliant and spotless.',
+        highlights: [
+          'Discreet black PVC-coated 8-inch mesh blends seamlessly with Spanish tile roofs',
+          'Non-invasive drone roof inspections protect delicate concrete roof tiles',
+          'Streak-free two-story window cleaning for custom homes (quotes for 2,000+ sq ft)',
+          'Seasonal holiday lighting installation and timely HOA-friendly removal'
+        ]
+      },
+      'henderson': {
+        city: 'Henderson',
+        tag: 'Green Valley, Anthem, Inspirada & Seven Hills',
+        headline: 'Henderson Solar Panel Cleaning & Exterior Maintenance',
+        intro: 'From Green Valley Ranch to Anthem and Inspirada, Henderson homeowners trust Solar H. (Honest) Cleaning for transparent pricing, pure deionized water washes, and lasting pigeon control.',
+        highlights: [
+          'Eliminates hard water mineral spots and desert pollen buildup',
+          'Complete pigeon exclusion with 8-inch PVC mesh, bird spikes & reflectors',
+          'Upfront pricing: $150/$175 solar cleaning, $6/$8 per linear ft critter guard',
+          'Before-and-after roof photos delivered immediately upon completion'
+        ]
+      }
+    };
+
+    const GALLERY_ITEMS = [
+      {
+        category: 'solar',
+        title: 'Desert Dust & Pollen Removal — North Las Vegas',
+        caption: '36-panel array restored with soft rotary brushes and 0 PPM deionized water. Zero chemicals, zero mineral streaks.',
+        badge: 'Solar Panel Cleaning',
+        img: 'images/solar-before-after.jpg'
+      },
+      {
+        category: 'critter',
+        title: '8-Inch PVC Critter Guard & J-Hooks — Summerlin',
+        caption: 'Full perimeter pigeon barrier installed cleanly around a two-story concrete tile roof array without drilling into panels.',
+        badge: 'Critter Guard',
+        img: 'images/critter-guard-mesh.jpg'
+      },
+      {
+        category: 'windows',
+        title: 'Streak-Free Residential & Commercial Glass — Henderson',
+        caption: 'Deionized pure-water exterior glass cleaning removing baked-on desert dust and glare across multi-level panes.',
+        badge: 'Window Cleaning',
+        img: 'images/window-cleaning.jpg'
+      },
+      {
+        category: 'solar',
+        title: 'Full Array Wash & Tile Roof Check — Las Vegas',
+        caption: 'Routine bi-annual maintenance on a single-story concrete tile roof with full before-and-after photo documentation.',
+        badge: 'Solar & Inspection',
+        img: 'images/hero-solar-cleaning.jpg'
+      }
+    ];
+
+    const FAQ_ITEMS = [
+      {
+        cat: 'dust',
+        q: 'Why shouldn’t I hose off my solar panels with Las Vegas tap water?',
+        a: 'Las Vegas Valley tap water has very high mineral content (calcium and magnesium). Spraying panels with a garden hose leaves white hard-water scale that bakes onto the glass in the Nevada sun and reduces energy output. We use 100% pure 0 PPM deionized water and soft rotary brushes with zero chemicals so panels dry completely spot-free without voiding warranties.'
+      },
+      {
+        cat: 'dust',
+        q: 'How often should solar panels be cleaned in the Las Vegas desert?',
+        a: 'Most Las Vegas, North Las Vegas, Summerlin, and Henderson homes benefit from cleaning twice per year—once in late spring after pollen and wind season, and once after late-summer monsoon dust storms. Homes near active construction or heavy pigeon activity may need quarterly checks.'
+      },
+      {
+        cat: 'pigeons',
+        q: 'Why do pigeons nest under solar panels, and how does Critter Guard stop them?',
+        a: 'Solar panels create a shaded, predator-free shelter that stays cooler than open rooftops in summer. Pigeons quickly build nests, drop corrosive waste on tiles and wiring, and attract mites. Our 8-inch PVC-coated wire mesh is custom-fitted around the entire array perimeter and fastened with stainless steel J-hooks—blocking entry permanently without drilling into your panels.'
+      },
+      {
+        cat: 'pigeons',
+        q: 'What if I already have old or sagging bird netting under my panels?',
+        a: 'We can safely remove failed or improperly installed mesh and replace it with our heavy-duty 8-inch PVC-coated barrier. Simply toggle the "+$200 re-netting fee" in our Instant Quote Calculator to include existing mesh removal in your estimate.'
+      },
+      {
+        cat: 'pricing',
+        q: 'How accurate is the Instant Quote Calculator?',
+        a: 'Our calculator uses our exact standard rates: Solar Panel Cleaning is $150 (1-story) or $175 (2-story) up to 50 panels (+$25 above 50 panels); Critter Guard is $6/ft (1-story) or $8/ft (2-story) plus $200 if re-netting is needed; Exterior Window Cleaning is $200 (1-story) or $350 (2-story) up to 2,000 sq ft (custom quote above 2,000 sq ft). Final price is always confirmed on-site prior to work.'
+      },
+      {
+        cat: 'pricing',
+        q: 'Will walking on my concrete tile roof break tiles during an inspection?',
+        a: 'For roof checks, our Non-Invasive Drone Roof Inspection keeps feet off your roof entirely while capturing clear aerial photos and video of concrete tiles and solar arrays. During cleaning or critter guard work, our technicians follow careful tile-roof stepping techniques.'
+      }
+    ];
+
+    const TIME_SLOTS = ['8:00 AM – 10:00 AM', '10:30 AM – 12:30 PM', '1:30 PM – 3:30 PM', '4:00 PM – 5:30 PM'];
+
+    function getUpcomingDates() {
+      const dates = [];
+      const base = new Date();
+      for (let i = 1; i <= 5; i++) {
+        const d = new Date(base);
+        d.setDate(base.getDate() + i);
+        dates.push({
+          dateObj: d,
+          dayShort: d.toLocaleDateString('en-US', { weekday: 'short' }),
+          dateShort: d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
+          fullLabel: d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })
+        });
+      }
+      return dates;
+    }
+    const UPCOMING_DATES = getUpcomingDates();
+
+    // ==================== NAVIGATION ====================
+    function showView(viewName, scrollToElId) {
+      state.currentView = viewName;
+      document.querySelectorAll('.view-section').forEach(sec => sec.classList.remove('active'));
+      const target = document.getElementById('view-' + viewName);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.nav === viewName);
+      });
+      document.getElementById('mobileMenu').classList.add('hidden');
+
+      if (scrollToElId) {
+        setTimeout(() => {
+          const el = document.getElementById(scrollToElId);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 60);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // ==================== QUOTE CALCULATOR ENGINE ====================
+    function computeQuote() {
+      const isTwoStory = state.stories === 2;
+      const items = [];
+      let total = 0;
+      let hasCustomQuote = false;
+
+      // 1. Solar Panel Cleaning
+      const solarBase = isTwoStory ? 175 : 150;
+      const solarOver50 = state.solar.panels > 50 ? 25 : 0;
+      const solarSubtotal = solarBase + solarOver50;
+      if (state.solar.enabled) {
+        total += solarSubtotal;
+        items.push({
+          name: `Solar Panel Cleaning (${isTwoStory ? '2-Story' : '1-Story'})`,
+          detail: `${state.solar.panels} panels${solarOver50 ? ' (includes +$25 over 50 panels)' : ' (up to 50 panels)'}`,
+          priceText: `$${solarSubtotal}`
+        });
+      }
+
+      // 2. Critter Guard Bird Proofing
+      const critterRate = isTwoStory ? 8 : 6;
+      const critterMeshCost = state.critter.feet * critterRate;
+      const renettingCost = state.critter.renetting ? 200 : 0;
+      const critterSubtotal = critterMeshCost + renettingCost;
+      if (state.critter.enabled) {
+        total += critterSubtotal;
+        items.push({
+          name: `Critter Guard Bird Proofing (${isTwoStory ? '2-Story' : '1-Story'})`,
+          detail: `${state.critter.feet} lin. ft × $${critterRate}/ft${renettingCost ? ' + $200 re-netting fee' : ''}`,
+          priceText: `$${critterSubtotal}`
+        });
+      }
+
+      // 3. Exterior Window Cleaning
+      const windowsBase = isTwoStory ? 350 : 200;
+      const windowsOver2000 = state.windows.sqft > 2000;
+      if (state.windows.enabled) {
+        if (windowsOver2000) {
+          hasCustomQuote = true;
+          items.push({
+            name: `Exterior Window Cleaning (${isTwoStory ? '2-Story' : '1-Story'})`,
+            detail: `${state.windows.sqft.toLocaleString()} sq ft (>2,000 sq ft — Custom Quote; base $${windowsBase}+)`,
+            priceText: 'Custom Quote'
+          });
+        } else {
+          total += windowsBase;
+          items.push({
+            name: `Exterior Window Cleaning (${isTwoStory ? '2-Story' : '1-Story'})`,
+            detail: `${state.windows.sqft.toLocaleString()} sq ft (up to 2,000 sq ft)`,
+            priceText: `$${windowsBase}`
+          });
+        }
+        if (state.windows.interior) {
+          hasCustomQuote = true;
+          items.push({
+            name: 'Interior Window Cleaning Add-On',
+            detail: 'Confirmed on-site based on pane count',
+            priceText: 'Custom Quote'
+          });
+        }
+      }
+
+      // 4. Drone Roof Inspection
+      if (state.drone.enabled) {
+        hasCustomQuote = true;
+        items.push({
+          name: 'Non-Invasive Drone Roof Inspection',
+          detail: 'Aerial photo/video for concrete tile roof & solar array',
+          priceText: 'Custom Quote'
+        });
+      }
+
+      // 5. Seasonal Holiday Lighting
+      if (state.holiday.enabled) {
+        hasCustomQuote = true;
+        items.push({
+          name: 'Seasonal Holiday Lighting (Install & Removal)',
+          detail: 'Roofline custom estimate confirmed on-site',
+          priceText: 'Custom Quote'
+        });
+      }
+
+      return { items, total, hasCustomQuote, solarSubtotal, critterSubtotal, critterRate, windowsBase, windowsOver2000 };
+    }
+
+    function renderQuoteUI() {
+      const q = computeQuote();
+      const isTwoStory = state.stories === 2;
+
+      // Story Toggle buttons
+      const b1 = document.getElementById('storyBtn1');
+      const b2 = document.getElementById('storyBtn2');
+      b1.className = `story-toggle py-3 px-4 rounded-xl border-2 text-sm font-bold transition flex items-center justify-center gap-2 ${!isTwoStory ? 'border-baby-600 bg-baby-50 text-baby-800' : 'border-slate-200 bg-white text-slate-700 hover:border-baby-300'}`;
+      b2.className = `story-toggle py-3 px-4 rounded-xl border-2 text-sm font-bold transition flex items-center justify-center gap-2 ${isTwoStory ? 'border-baby-600 bg-baby-50 text-baby-800' : 'border-slate-200 bg-white text-slate-700 hover:border-baby-300'}`;
+
+      document.getElementById('quoteCity').value = state.city;
+      document.getElementById('summaryHeaderMeta').textContent = `${isTwoStory ? 'Two-Story' : 'Single-Story'} • ${state.city}`;
+
+      // Solar card
+      document.getElementById('chkSolar').checked = state.solar.enabled;
+      document.getElementById('card-solar').className = `rounded-2xl border-2 p-4 sm:p-5 transition ${state.solar.enabled ? 'border-baby-500 bg-baby-50/40' : 'border-slate-200 bg-white'}`;
+      document.getElementById('optsSolar').classList.toggle('hidden', !state.solar.enabled);
+      document.getElementById('badgeSolarPrice').textContent = `$${q.solarSubtotal}`;
+      document.getElementById('badgeSolarPrice').className = `text-right font-display font-extrabold text-lg shrink-0 ${state.solar.enabled ? 'text-baby-700' : 'text-slate-400'}`;
+      document.getElementById('solarOver50Notice').classList.toggle('hidden', state.solar.panels <= 50);
+
+      // Critter card
+      document.getElementById('chkCritter').checked = state.critter.enabled;
+      document.getElementById('card-critter').className = `rounded-2xl border-2 p-4 sm:p-5 transition ${state.critter.enabled ? 'border-baby-500 bg-baby-50/40' : 'border-slate-200 bg-white'}`;
+      document.getElementById('optsCritter').classList.toggle('hidden', !state.critter.enabled);
+      document.getElementById('badgeCritterPrice').textContent = `$${q.critterSubtotal}`;
+      document.getElementById('badgeCritterPrice').className = `text-right font-display font-extrabold text-lg shrink-0 ${state.critter.enabled ? 'text-baby-700' : 'text-slate-400'}`;
+      document.getElementById('critterRateHint').textContent = `$${q.critterRate} / linear ft (${isTwoStory ? 'Two-Story' : 'Single-Story'})`;
+      document.getElementById('chkRenetting').checked = state.critter.renetting;
+
+      // Windows card
+      document.getElementById('chkWindows').checked = state.windows.enabled;
+      document.getElementById('card-windows').className = `rounded-2xl border-2 p-4 sm:p-5 transition ${state.windows.enabled ? 'border-baby-500 bg-baby-50/40' : 'border-slate-200 bg-white'}`;
+      document.getElementById('optsWindows').classList.toggle('hidden', !state.windows.enabled);
+      document.getElementById('badgeWindowsPrice').textContent = q.windowsOver2000 ? 'Custom' : `$${q.windowsBase}`;
+      document.getElementById('badgeWindowsPrice').className = `text-right font-display font-extrabold text-lg shrink-0 ${state.windows.enabled ? (q.windowsOver2000 ? 'text-amber-700' : 'text-baby-700') : 'text-slate-400'}`;
+      document.getElementById('windowsCustomNotice').classList.toggle('hidden', !q.windowsOver2000);
+      document.getElementById('chkInteriorWindows').checked = state.windows.interior;
+
+      // Add-on cards
+      document.getElementById('chkDrone').checked = state.drone.enabled;
+      document.getElementById('card-drone').className = `rounded-2xl border-2 p-4 cursor-pointer transition flex flex-col justify-between gap-2 ${state.drone.enabled ? 'border-baby-500 bg-baby-50/40' : 'border-slate-200 bg-white'}`;
+
+      document.getElementById('chkHoliday').checked = state.holiday.enabled;
+      document.getElementById('card-holiday').className = `rounded-2xl border-2 p-4 cursor-pointer transition flex flex-col justify-between gap-2 ${state.holiday.enabled ? 'border-baby-500 bg-baby-50/40' : 'border-slate-200 bg-white'}`;
+
+      // Itemized list in sticky summary
+      const listEl = document.getElementById('itemizedList');
+      if (q.items.length === 0) {
+        listEl.innerHTML = `<div class="text-center py-4 text-xs text-slate-500 bg-slate-50 rounded-xl border border-dashed border-slate-200">Select at least one service on the left to build your instant estimate.</div>`;
+      } else {
+        listEl.innerHTML = q.items.map(item => `
+          <div class="flex items-start justify-between gap-3 pb-3 border-b border-slate-100 last:border-b-0 last:pb-0">
+            <div>
+              <div class="font-bold text-slate-900 text-xs sm:text-sm">${item.name}</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">${item.detail}</div>
+            </div>
+            <div class="font-display font-bold text-sm shrink-0 ${item.priceText === 'Custom Quote' ? 'text-amber-700' : 'text-slate-900'}">${item.priceText}</div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('totalEstimateDisplay').textContent = q.total > 0 ? `$${q.total.toLocaleString()}` : (q.hasCustomQuote ? 'Custom' : '$0');
+      document.getElementById('customQuoteTag').classList.toggle('hidden', !q.hasCustomQuote);
+    }
+
+    function renderCalendarSlots() {
+      const dateStrip = document.getElementById('calendarDateStrip');
+      dateStrip.innerHTML = UPCOMING_DATES.map((d, idx) => `
+        <button type="button" data-date-idx="${idx}" class="py-2 px-1.5 rounded-xl border text-center transition ${idx === state.selectedDateIdx ? 'bg-baby-600 text-white border-baby-600 shadow-xs' : 'bg-white text-slate-700 border-slate-200 hover:border-baby-300'}">
+          <div class="text-[10px] font-bold uppercase opacity-80">${d.dayShort}</div>
+          <div class="text-xs font-extrabold mt-0.5">${d.dateShort}</div>
+        </button>
+      `).join('');
+
+      const slotsEl = document.getElementById('calendarTimeSlots');
+      slotsEl.innerHTML = TIME_SLOTS.map(slot => `
+        <button type="button" data-slot="${slot}" class="py-2 px-2.5 rounded-xl border text-xs font-bold transition ${slot === state.selectedSlot ? 'bg-baby-100 text-baby-900 border-baby-500' : 'bg-white text-slate-600 border-slate-200 hover:border-baby-300'}">
+          ${slot}
+        </button>
+      `).join('');
+
+      const activeDate = UPCOMING_DATES[state.selectedDateIdx];
+      document.getElementById('selectedSlotText').textContent = `Selected: ${activeDate.fullLabel} • ${state.selectedSlot}`;
+    }
+
+    // ==================== DEDICATED SERVICE PAGES RENDERER ====================
+    function renderServiceDetail(key) {
+      state.activeServiceTab = key;
+      document.querySelectorAll('.service-tab').forEach(btn => {
+        const active = btn.dataset.serviceTab === key;
+        btn.className = `service-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition ${active ? 'bg-baby-600 text-white border-baby-600 shadow-xs' : 'bg-baby-50 text-baby-800 border-baby-200 hover:bg-baby-100'}`;
+      });
+      const svc = SERVICES_DATA[key];
+      document.getElementById('serviceDetailContainer').innerHTML = `
+        <div class="grid lg:grid-cols-12 gap-8 items-center bg-baby-50/50 rounded-3xl p-6 sm:p-8 border border-baby-200">
+          <div class="lg:col-span-5">
+            <img src="${svc.img}" alt="${svc.title}" class="w-full h-64 sm:h-72 object-cover rounded-2xl shadow-md border-2 border-white" />
+          </div>
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-white border border-baby-200 text-xs font-bold text-baby-700">${svc.badge}</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">${svc.title}</h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">${svc.summary}</p>
+            <ul class="space-y-2 pt-1">
+              ${svc.bullets.map(b => `<li class="flex items-start gap-2 text-sm text-slate-700"><span class="text-baby-600 font-bold mt-0.5">&#10003;</span><span>${b}</span></li>`).join('')}
+            </ul>
+            <div class="flex flex-wrap gap-3 pt-3">
+              <button type="button" data-quote-service="${key}" class="px-5 py-3 rounded-xl text-sm font-bold bg-baby-600 text-white hover:bg-baby-700 transition">Get a Quote for This Service</button>
+              <button type="button" data-action="goto-booking" class="px-5 py-3 rounded-xl text-sm font-bold bg-white text-baby-800 border border-baby-300 hover:bg-baby-100 transition">Book Now</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== LOCAL SEO AREA PAGES RENDERER ====================
+    function renderAreaDetail(key) {
+      state.activeAreaTab = key;
+      document.querySelectorAll('.area-tab').forEach(btn => {
+        const active = btn.dataset.areaTab === key;
+        btn.className = `area-tab px-4 py-2.5 rounded-xl text-sm font-bold border transition ${active ? 'bg-baby-600 text-white border-baby-600 shadow-xs' : 'bg-white text-slate-700 border-baby-200 hover:bg-baby-50'}`;
+      });
+      const area = AREAS_DATA[key];
+      document.getElementById('areaDetailContainer').innerHTML = `
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-baby-200 shadow-xs grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-baby-100 text-baby-800 text-xs font-bold">${area.tag}</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">${area.headline}</h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">${area.intro}</p>
+            <ul class="space-y-2.5 pt-1">
+              ${area.highlights.map(h => `<li class="flex items-start gap-2.5 text-sm text-slate-700"><span class="w-5 h-5 rounded-full bg-baby-100 text-baby-700 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span><span>${h}</span></li>`).join('')}
+            </ul>
+            <div class="flex flex-wrap gap-3 pt-3">
+              <button type="button" data-quote-city="${area.city}" class="px-5 py-3 rounded-xl text-sm font-bold bg-baby-600 text-white hover:bg-baby-700 transition">Get a ${area.city} Quote</button>
+              <button type="button" data-action="goto-booking" class="px-5 py-3 rounded-xl text-sm font-bold bg-baby-100 text-baby-800 hover:bg-baby-200 transition">Book Now</button>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-baby-50 rounded-2xl p-6 border border-baby-200 space-y-3">
+            <div class="text-xs font-bold uppercase tracking-wider text-baby-700">${area.city} Standard Rates</div>
+            <div class="flex justify-between text-sm py-2 border-b border-baby-200/70"><span class="text-slate-700">Solar Cleaning (1-Story / 2-Story)</span><span class="font-bold text-slate-900">$150 / $175</span></div>
+            <div class="flex justify-between text-sm py-2 border-b border-baby-200/70"><span class="text-slate-700">Critter Guard (1-Story / 2-Story)</span><span class="font-bold text-slate-900">$6 / $8 per ft</span></div>
+            <div class="flex justify-between text-sm py-2 border-b border-baby-200/70"><span class="text-slate-700">Exterior Windows (up to 2,000 sq ft)</span><span class="font-bold text-slate-900">$200 / $350</span></div>
+            <div class="flex justify-between text-sm py-2"><span class="text-slate-700">Drone Inspection &amp; Holiday Lights</span><span class="font-bold text-baby-700">Custom Add-On</span></div>
+            <p class="text-[11px] text-slate-500 pt-1">Final price confirmed on-site prior to work.</p>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== GALLERY RENDERER ====================
+    function renderGallery() {
+      const items = state.galleryFilter === 'all' ? GALLERY_ITEMS : GALLERY_ITEMS.filter(i => i.category === state.galleryFilter);
+      document.querySelectorAll('.gal-filter').forEach(btn => {
+        const active = btn.dataset.galleryFilter === state.galleryFilter;
+        btn.className = `gal-filter px-3.5 py-2 rounded-xl text-xs font-bold transition ${active ? 'bg-baby-600 text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-baby-50'}`;
+      });
+      document.getElementById('galleryGrid').innerHTML = items.map(item => `
+        <div class="bg-white rounded-2xl overflow-hidden border border-baby-200 shadow-xs flex flex-col">
+          <div class="relative">
+            <img src="${item.img}" alt="${item.title}" class="w-full h-64 object-cover" />
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-baby-800 text-xs font-bold shadow-xs">${item.badge}</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-lg text-slate-900">${item.title}</h3>
+              <p class="text-sm text-slate-600 mt-1">${item.caption}</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex justify-end">
+              <button type="button" data-quote-service="${item.category}" class="text-xs font-bold text-baby-700 hover:text-baby-900">Get a similar quote &rarr;</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ==================== FAQ RENDERER ====================
+    function renderFAQ() {
+      const items = state.faqFilter === 'all' ? FAQ_ITEMS : FAQ_ITEMS.filter(f => f.cat === state.faqFilter);
+      document.querySelectorAll('.faq-filter').forEach(btn => {
+        const active = btn.dataset.faqFilter === state.faqFilter;
+        btn.className = `faq-filter px-3.5 py-2 rounded-xl text-xs font-bold transition ${active ? 'bg-baby-600 text-white' : 'bg-baby-50 text-baby-800 border border-baby-200 hover:bg-baby-100'}`;
+      });
+      document.getElementById('faqList').innerHTML = items.map((item, idx) => `
+        <div class="rounded-2xl border border-baby-200 bg-white overflow-hidden">
+          <button type="button" data-faq-toggle="${idx}" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-baby-50/60 transition">
+            <span class="font-display font-bold text-sm sm:text-base text-slate-900">${item.q}</span>
+            <span class="text-baby-600 font-bold text-lg shrink-0" id="faqIcon-${idx}">${idx === 0 ? '−' : '+'}</span>
+          </button>
+          <div id="faqAns-${idx}" class="${idx === 0 ? '' : 'hidden'} px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-baby-100 pt-3">
+            ${item.a}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ==================== TOAST & CLIPBOARD ====================
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    function copyTextSafe(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('Quote summary copied!')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Quote summary copied!'); } catch (e) { showToast('Copy not supported in this browser.'); }
+      document.body.removeChild(ta);
+    }
+
+    // ==================== BOOKING SUBMISSION ====================
+    let lastQuotePlainText = '';
+function handleBookingSubmit() {
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyu8fi7ga3F0c5qmKDWoDzYsjNw1tGprAP7qSNdgQaLr00RdeF2fhHqx-QnvYo3p3syEg/exec';
+      const q = computeQuote();
+      const errBanner = document.getElementById('formErrorBanner');
+      errBanner.classList.add('hidden');
+
+      if (q.items.length === 0) {
+        errBanner.textContent = 'Please select at least one service before submitting your booking request.';
+        errBanner.classList.remove('hidden');
+        return;
+      }
+
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const email = document.getElementById('custEmail').value.trim();
+      const address = document.getElementById('custAddress').value.trim();
+      const notes = document.getElementById('custNotes').value.trim();
+
+      if (!name || !phone || !email || !address) {
+        errBanner.textContent = 'Please fill in your name, phone, email, and street address to confirm your quote and booking slot.';
+        errBanner.classList.remove('hidden');
+        return;
+      }
+
+      const activeDate = UPCOMING_DATES[state.selectedDateIdx];
+      const storyLabel = state.stories === 2 ? 'Two-Story' : 'Single-Story';
+      const totalLabel = q.total > 0 ? `$${q.total.toLocaleString()}${q.hasCustomQuote ? ' + Custom Quote Items' : ''}` : 'Custom Quote';
+
+      const lines = [
+        `Solar H. (Honest) Cleaning LLC — Instant Quote & Booking Request`,
+        `Customer: ${name} (${phone} | ${email})`,
+        `Property: ${address}, ${state.city}, NV (${storyLabel})`,
+        `Preferred Google Calendar Slot: ${activeDate.fullLabel} | ${state.selectedSlot}`,
+        ``,
+        `Itemized Services:`,
+        ...q.items.map(i => `- ${i.name}: ${i.priceText} (${i.detail})`),
+        ``,
+        `Estimated Total: ${totalLabel}`,
+        `Disclaimer: Final price confirmed on-site prior to work.`,
+        notes ? `Notes: ${notes}` : ''
+      ].filter(Boolean);
+
+      lastQuotePlainText = lines.join('\n');
+
+      // Populate Modal
+      document.getElementById('modalSummaryContent').innerHTML = `
+        <div class="font-bold text-slate-900">${name} &bull; ${state.city} (${storyLabel})</div>
+        <div><span class="font-semibold">Address:</span> ${address}</div>
+        <div><span class="font-semibold">Requested Slot:</span> ${activeDate.fullLabel} (${state.selectedSlot})</div>
+        <div class="pt-2 border-t border-baby-200 space-y-1">
+          ${q.items.map(i => `<div class="flex justify-between gap-2"><span>${i.name}</span><span class="font-bold">${i.priceText}</span></div>`).join('')}
+        </div>
+        <div class="pt-2 border-t border-baby-200 flex justify-between font-extrabold text-baby-800 text-sm">
+          <span>Estimated Total</span>
+          <span>${totalLabel}</span>
+        </div>
+      `;
+
+      const subject = encodeURIComponent(`Instant Quote & Booking: ${name} (${state.city}) - ${totalLabel}`);
+      const body = encodeURIComponent(lastQuotePlainText);
+      document.getElementById('modalMailtoBtn').href = `mailto:solarhonestcleaning@gmail.com?subject=${subject}&body=${body}`;
+
+      // Build Google Calendar link
+      const d = activeDate.dateObj;
+      const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+      const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent('Solar H. Cleaning Appointment')}&dates=${ymd}T160000Z/${ymd}T180000Z&details=${encodeURIComponent(lastQuotePlainText)}&location=${encodeURIComponent(address + ', ' + state.city + ', NV')}`;
+      document.getElementById('modalGcalBtn').href = gcalUrl;
+
+      // Send quote to Google Apps Script (logs to Sheet + emails you)
+      const statusBox = document.createElement('div');
+      statusBox.className = 'mt-2 text-xs font-bold px-3 py-2 rounded-xl bg-baby-100 text-baby-800 border border-baby-200';
+      statusBox.textContent = 'Sending your quote request...';
+      document.getElementById('modalSummaryContent').appendChild(statusBox);
+      document.getElementById('confirmModal').classList.remove('hidden');
+
+      fetch(GOOGLE_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          name,
+          phone,
+          email,
+          city: state.city,
+          address,
+          stories: state.stories,
+          services: q.items.map(i => `${i.name} (${i.priceText})`).join(', '),
+          total: totalLabel,
+          slot: `${activeDate.fullLabel} | ${state.selectedSlot}`,
+          notes
+        })
+      })
+        .then(() => {
+          statusBox.className = 'mt-2 text-xs font-bold px-3 py-2 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200';
+          statusBox.textContent = 'Quote sent! We will follow up shortly to confirm your slot.';
+        })
+        .catch(() => {
+          statusBox.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-xl bg-amber-50 text-amber-800 border border-amber-200';
+          statusBox.textContent = 'Could not send automatically — please tap the email button below.';
+        });
+    }
+
+    // ==================== EVENT WIRING ====================
+    document.addEventListener('click', (e) => {
+      const navBtn = e.target.closest('[data-nav]');
+      if (navBtn) {
+        showView(navBtn.dataset.nav);
+        return;
+      }
+      const actionBtn = e.target.closest('[data-action]');
+      if (actionBtn) {
+        if (actionBtn.dataset.action === 'goto-quote') showView('quote');
+        if (actionBtn.dataset.action === 'goto-booking') showView('quote', 'bookingCalendarBlock');
+        return;
+      }
+      const openSvc = e.target.closest('[data-open-service]');
+      if (openSvc) {
+        renderServiceDetail(openSvc.dataset.openService);
+        showView('services');
+        return;
+      }
+      const svcTab = e.target.closest('[data-service-tab]');
+      if (svcTab) {
+        renderServiceDetail(svcTab.dataset.serviceTab);
+        return;
+      }
+      const quoteSvc = e.target.closest('[data-quote-service]');
+      if (quoteSvc) {
+        const s = quoteSvc.dataset.quoteService;
+        if (s === 'solar') state.solar.enabled = true;
+        if (s === 'critter') state.critter.enabled = true;
+        if (s === 'windows') state.windows.enabled = true;
+        if (s === 'drone') state.drone.enabled = true;
+        if (s === 'holiday') state.holiday.enabled = true;
+        renderQuoteUI();
+        showView('quote');
+        return;
+      }
+      const openArea = e.target.closest('[data-open-area]');
+      if (openArea) {
+        renderAreaDetail(openArea.dataset.openArea);
+        showView('areas');
+        return;
+      }
+      const areaTab = e.target.closest('[data-area-tab]');
+      if (areaTab) {
+        renderAreaDetail(areaTab.dataset.areaTab);
+        return;
+      }
+      const quoteCity = e.target.closest('[data-quote-city]');
+      if (quoteCity) {
+        state.city = quoteCity.dataset.quoteCity;
+        renderQuoteUI();
+        showView('quote');
+        return;
+      }
+      const galFilter = e.target.closest('[data-gallery-filter]');
+      if (galFilter) {
+        state.galleryFilter = galFilter.dataset.galleryFilter;
+        renderGallery();
+        return;
+      }
+      const faqFilter = e.target.closest('[data-faq-filter]');
+      if (faqFilter) {
+        state.faqFilter = faqFilter.dataset.faqFilter;
+        renderFAQ();
+        return;
+      }
+      const faqToggle = e.target.closest('[data-faq-toggle]');
+      if (faqToggle) {
+        const idx = faqToggle.dataset.faqToggle;
+        const ans = document.getElementById('faqAns-' + idx);
+        const icon = document.getElementById('faqIcon-' + idx);
+        const isHidden = ans.classList.toggle('hidden');
+        icon.textContent = isHidden ? '+' : '−';
+        return;
+      }
+      const dateBtn = e.target.closest('[data-date-idx]');
+      if (dateBtn) {
+        state.selectedDateIdx = Number(dateBtn.dataset.dateIdx);
+        renderCalendarSlots();
+        return;
+      }
+      const slotBtn = e.target.closest('[data-slot]');
+      if (slotBtn) {
+        state.selectedSlot = slotBtn.dataset.slot;
+        renderCalendarSlots();
+        return;
+      }
+    });
+
+    // Mobile Menu
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // Story toggles & city
+    document.getElementById('storyBtn1').addEventListener('click', () => { state.stories = 1; renderQuoteUI(); });
+    document.getElementById('storyBtn2').addEventListener('click', () => { state.stories = 2; renderQuoteUI(); });
+    document.getElementById('quoteCity').addEventListener('change', (e) => { state.city = e.target.value; renderQuoteUI(); });
+
+    // Solar controls
+    document.getElementById('chkSolar').addEventListener('change', (e) => { state.solar.enabled = e.target.checked; renderQuoteUI(); });
+    document.getElementById('solarPanelsRange').addEventListener('input', (e) => {
+      state.solar.panels = Number(e.target.value);
+      document.getElementById('solarPanelsNum').value = state.solar.panels;
+      renderQuoteUI();
+    });
+    document.getElementById('solarPanelsNum').addEventListener('input', (e) => {
+      const v = Math.max(1, Number(e.target.value) || 1);
+      state.solar.panels = v;
+      document.getElementById('solarPanelsRange').value = Math.min(100, v);
+      renderQuoteUI();
+    });
+
+    // Critter Guard controls
+    document.getElementById('chkCritter').addEventListener('change', (e) => { state.critter.enabled = e.target.checked; renderQuoteUI(); });
+    document.getElementById('critterFeetRange').addEventListener('input', (e) => {
+      state.critter.feet = Number(e.target.value);
+      document.getElementById('critterFeetNum').value = state.critter.feet;
+      renderQuoteUI();
+    });
+    document.getElementById('critterFeetNum').addEventListener('input', (e) => {
+      const v = Math.max(1, Number(e.target.value) || 1);
+      state.critter.feet = v;
+      document.getElementById('critterFeetRange').value = Math.min(300, v);
+      renderQuoteUI();
+    });
+    document.getElementById('chkRenetting').addEventListener('change', (e) => { state.critter.renetting = e.target.checked; renderQuoteUI(); });
+
+    // Window controls
+    document.getElementById('chkWindows').addEventListener('change', (e) => { state.windows.enabled = e.target.checked; renderQuoteUI(); });
+    document.getElementById('windowSqftRange').addEventListener('input', (e) => {
+      state.windows.sqft = Number(e.target.value);
+      document.getElementById('windowSqftNum').value = state.windows.sqft;
+      renderQuoteUI();
+    });
+    document.getElementById('windowSqftNum').addEventListener('input', (e) => {
+      const v = Math.max(400, Number(e.target.value) || 400);
+      state.windows.sqft = v;
+      document.getElementById('windowSqftRange').value = Math.min(4500, v);
+      renderQuoteUI();
+    });
+    document.getElementById('chkInteriorWindows').addEventListener('change', (e) => { state.windows.interior = e.target.checked; renderQuoteUI(); });
+
+    // Add-ons
+    document.getElementById('chkDrone').addEventListener('change', (e) => { state.drone.enabled = e.target.checked; renderQuoteUI(); });
+    document.getElementById('chkHoliday').addEventListener('change', (e) => { state.holiday.enabled = e.target.checked; renderQuoteUI(); });
+
+    // Reset button
+    document.getElementById('resetQuoteBtn').addEventListener('click', () => {
+      state.stories = 1;
+      state.city = 'North Las Vegas';
+      state.solar = { enabled: true, panels: 28 };
+      state.critter = { enabled: false, feet: 80, renetting: false };
+      state.windows = { enabled: false, sqft: 1800, interior: false };
+      state.drone = { enabled: false };
+      state.holiday = { enabled: false };
+      document.getElementById('solarPanelsRange').value = 28;
+      document.getElementById('solarPanelsNum').value = 28;
+      document.getElementById('critterFeetRange').value = 80;
+      document.getElementById('critterFeetNum').value = 80;
+      document.getElementById('windowSqftRange').value = 1800;
+      document.getElementById('windowSqftNum').value = 1800;
+      renderQuoteUI();
+      showToast('Quote calculator reset to defaults.');
+    });
+
+    // Submit & Modal buttons
+    document.getElementById('submitBookingBtn').addEventListener('click', handleBookingSubmit);
+    document.getElementById('closeModalBtn').addEventListener('click', () => document.getElementById('confirmModal').classList.add('hidden'));
+    document.getElementById('copyQuoteBtn').addEventListener('click', () => copyTextSafe(lastQuotePlainText));
+
+    // Commercial Form
+    document.getElementById('commercialForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const comp = document.getElementById('commCompany').value.trim();
+      const contact = document.getElementById('commContact').value.trim();
+      const scope = document.getElementById('commScope').value;
+      const box = document.getElementById('commSuccessMsg');
+      box.innerHTML = `Inquiry prepared for <strong>${comp}</strong> (${scope}). <a href="mailto:solarhonestcleaning@gmail.com?subject=${encodeURIComponent('Commercial Inquiry: ' + comp)}&body=${encodeURIComponent('Contact: ' + contact + '\nService: ' + scope + '\nDetails: ' + document.getElementById('commDetails').value)}" class="underline ml-1">Open email to solarhonestcleaning@gmail.com &rarr;</a>`;
+      box.classList.remove('hidden');
+      showToast('Commercial proposal summary ready!');
+    });
+
+    // ==================== INITIALIZE ====================
+    renderQuoteUI();
+    renderCalendarSlots();
+    renderServiceDetail('solar');
+    renderAreaDetail('north-las-vegas');
+    renderGallery();
+    renderFAQ();
+    showView('home');
+    if (window.lucide && window.lucide.createIcons) {
+      window.lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
