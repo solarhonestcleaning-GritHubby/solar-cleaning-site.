@@ -234,7 +234,7 @@
                 <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur rounded-2xl p-4 shadow-lg border border-baby-100 flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <div class="text-xs font-bold uppercase tracking-wider text-baby-600">Instant Transparent Pricing</div>
-                    <div class="text-sm font-bold text-slate-900">Solar Cleaning from $150 &bull; Critter Guard from $6/ft</div>
+                    <div class="text-sm font-bold text-slate-900">Solar Cleaning from $150 &bull; Critter Guard from $5.50/ft</div>
                   </div>
                   <button type="button" data-action="goto-quote" class="px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-baby-600 hover:bg-baby-700 transition">
                     Calculate Yours &rarr;
@@ -280,7 +280,7 @@
             <img src="solar clean.jpg" alt="8-inch PVC-coated wire mesh critter guard installed with J-hooks" class="w-full h-44 object-cover" />
             <div class="p-6 flex-1 flex flex-col">
               <div class="inline-flex items-center gap-1.5 text-xs font-bold text-baby-700 bg-baby-50 px-2.5 py-1 rounded-full w-fit mb-3">
-                $6/ft (1-Story) &bull; $8/ft (2-Story)
+                $5.50/ft (1-Story) &bull; $7/ft (2-Story)
               </div>
               <h3 class="font-display font-bold text-xl text-slate-900">Pigeon Control &amp; Critter Guard</h3>
               <p class="text-sm text-slate-600 mt-2 flex-1">Heavy-duty 8-inch PVC-coated wire mesh netting secured with non-penetrating J-hooks, stainless steel bird spikes, and bird scare reflectors.</p>
@@ -380,8 +380,8 @@
             <h3 class="font-display font-bold text-2xl text-slate-900">2. Pigeon Control &amp; 8-Inch PVC Critter Guard</h3>
             <p class="text-slate-600 mt-2">Pigeons love nesting under solar panels, causing chewed wires, foul odors, and roof damage. We install heavy-duty 8-inch PVC-coated galvanized wire mesh around the entire perimeter using non-penetrating stainless steel J-hooks—never drilling into your panels or roof.</p>
             <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-sm text-slate-700">
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-baby-600"></i> 1-Story Homes: $6 per linear foot</li>
-              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-baby-600"></i> 2-Story Homes: $8 per linear foot</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-baby-600"></i> 1-Story Homes: $5.50 per linear foot</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-baby-600"></i> 2-Story Homes: $7per linear foot</li>
               <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-baby-600"></i> Nest &amp; dropping remediation available</li>
               <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-baby-600"></i> Bird spikes &amp; scare reflectors for ledges</li>
             </ul>
@@ -465,7 +465,7 @@
                     <span class="font-bold text-slate-900">8" PVC Critter Guard Netting</span>
                     <span id="priceCritterLabel" class="text-sm font-bold text-baby-700">$0</span>
                   </div>
-                  <p class="text-xs text-slate-500 mt-0.5">$6/ft (1-Story) or $8/ft (2-Story) with non-penetrating J-hooks.</p>
+                  <p class="text-xs text-slate-500 mt-0.5">$5.50/ft (1-Story) or $7/ft (2-Story) (2-Story) with non-penetrating J-hooks.</p>
                   <div id="critterSliderWrap" class="hidden mt-3 pt-3 border-t border-slate-200">
                     <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
                       <span>Estimated Perimeter:</span>
@@ -803,7 +803,7 @@
         document.getElementById('critterSliderWrap').classList.toggle('hidden', !svcCritter.checked);
         let critterPrice = 0;
         if (svcCritter.checked) {
-          critterPrice = feet * (stories === 1 ? 6 : 8);
+          critterPrice = feet * (stories === 1 ? 5.5 : 7);
           total += critterPrice;
         }
         document.getElementById('priceCritterLabel').textContent = '$' + critterPrice;
