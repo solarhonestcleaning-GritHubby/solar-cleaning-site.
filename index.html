@@ -841,10 +841,10 @@
           phone: document.getElementById('custPhone').value.trim(),
           email: document.getElementById('custEmail').value.trim(),
           address: document.getElementById('custAddress').value.trim(),
-          date: document.getElementById('custDate').value || 'Flexible',
+          slot: document.getElementById('custDate').value || 'Flexible',
           stories: stories + '-Story',
           services: selectedServices.join(', ') || 'General Inquiry',
-          estimate: document.getElementById('totalEstimate').textContent
+          total: document.getElementById('totalEstimate').textContent
         };
 
         submitBtn.disabled = true;
