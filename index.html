@@ -502,6 +502,17 @@
                   <p class="text-xs text-slate-500 mt-0.5">$200 (1-Story) or $350 (2-Story) for homes up to 2,000 sq ft.</p>
                 </div>
               </label>
+              <!-- Pigeon Dropping Roof Cleaning -->
+<label class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 hover:border-baby-300 cursor-pointer bg-slate-50/50">
+  <input type="checkbox" id="svcRoofCleaning" class="mt-1 w-5 h-5 accent-baby-600 rounded" />
+  <div class="flex-1">
+    <div class="flex items-center justify-between">
+      <span class="font-bold text-slate-900">Pigeon Dropping Roof Cleaning</span>
+      <span id="priceRoofCleaningLabel" class="text-sm font-bold text-baby-700">$0</span>
+    </div>
+    <p class="text-xs text-slate-500 mt-0.5">$115 (1-Story) or $165 (2-Story) — cleans only the roof of any bird droppings.</p>
+  </div>
+</label>
             </div>
           </div>
 
@@ -766,6 +777,7 @@
           document.getElementById('svcSolar').checked = (svc === 'solar');
           document.getElementById('svcCritter').checked = (svc === 'critter');
           document.getElementById('svcWindows').checked = (svc === 'windows');
+          document.getElementById('svcRoofCleaning').checked = (svc === 'roof');
           updateCalculator();
           showView('quote');
         });
@@ -779,6 +791,7 @@
       const svcCritter = document.getElementById('svcCritter');
       const svcPigeon = document.getElementById('svcPigeon');
       const svcWindows = document.getElementById('svcWindows');
+      const svcRoofCleaning = document.getElementById('svcRoofCleaning');
       const panelCount = document.getElementById('panelCount');
       const critterFeet = document.getElementById('critterFeet');
 
@@ -833,11 +846,18 @@ if (svcCritter.checked) {
           total += windowsPrice;
         }
         document.getElementById('priceWindowsLabel').textContent = '$' + windowsPrice;
+        // Pigeon Dropping Roof Cleaning
+let roofCleaningPrice = 0;
+if (svcRoofCleaning.checked) {
+  roofCleaningPrice = stories === 1 ? 115 : 165;
+  total += roofCleaningPrice;
+}
+document.getElementById('priceRoofCleaningLabel').textContent = '$' + roofCleaningPrice;
 
         document.getElementById('totalEstimate').textContent = '$' + total.toLocaleString();
       }
 
-      [svcSolar, svcCritter,svcPigeon, svcWindows].forEach(el => el.addEventListener('change', updateCalculator));
+      [svcSolar, svcCritter,svcPigeon, svcWindows, svcRoofCleaning].forEach(el => el.addEventListener('change', updateCalculator));
       [panelCount, critterFeet].forEach(el => el.addEventListener('input', updateCalculator));
       updateCalculator();
 
@@ -856,6 +876,7 @@ if (svcCritter.checked) {
   selectedServices.push(`Critter Guard (${critterFeet.value} ft${pigeonNote})`);
 }
         if (svcWindows.checked) selectedServices.push('Window Cleaning');
+        if (svcRoofCleaning.checked) selectedServices.push('Pigeon Dropping Roof Cleaning');
 
         const payload = {
           name: document.getElementById('custName').value.trim(),
