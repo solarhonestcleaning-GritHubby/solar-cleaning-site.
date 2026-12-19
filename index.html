@@ -418,15 +418,15 @@
 <div>
   <label class="block text-sm font-bold text-slate-900 mb-2">1. Home Height / Property Type</label>
   <div class="grid grid-cols-3 gap-2 sm:gap-3">
-    <button type="button" id="story1Btn" class="story-btn px-3 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition">
-      1-Story Home
-    </button>
-    <button type="button" id="story2Btn" class="story-btn px-3 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition">
-      2-Story Home
-    </button>
-    <button type="button" id="storyCommercialBtn" class="story-btn px-3 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition">
-      Commercial
-    </button>
+  <button type="button" id="story1Btn" class="story-btn px-2 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-xs sm:text-sm transition">
+                  1-Story Home
+                </button>
+                <button type="button" id="story2Btn" class="story-btn px-2 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-xs sm:text-sm hover:border-baby-300 transition">
+                  2-Story Home
+                </button>
+                <button type="button" id="storyCommercialBtn" class="story-btn px-2 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-xs sm:text-sm hover:border-baby-300 transition">
+                  Commercial
+                </button>
   </div>
 </div>
             <!-- Services Checkboxes -->
@@ -791,8 +791,8 @@
       const critterFeet = document.getElementById('critterFeet');
 function setStories(num) {
   stories = num;
-  const activeClass = 'story-btn px-3 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition';
-  const inactiveClass = 'story-btn px-3 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition';
+ const activeClass = 'story-btn px-2 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-xs sm:text-sm transition';
+    const inactiveClass = 'story-btn px-2 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-xs sm:text-sm hover:border-baby-300 transition';
   story1Btn.className = stories === 1 ? activeClass : inactiveClass;
   story2Btn.className = stories === 2 ? activeClass : inactiveClass;
   storyCommercialBtn.className = stories === 'commercial' ? activeClass : inactiveClass;
