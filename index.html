@@ -422,19 +422,21 @@
         <div class="grid lg:grid-cols-12 gap-8 items-start">
           <!-- Calculator Controls -->
           <div class="lg:col-span-7 bg-white rounded-2xl border border-baby-200 p-6 sm:p-8 shadow-sm space-y-6">
-            <!-- Story Selector -->
-            <div>
-              <label class="block text-sm font-bold text-slate-900 mb-2">1. Home Height</label>
-              <div class="grid grid-cols-2 gap-3">
-                <button type="button" id="story1Btn" class="story-btn px-4 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition">
-                  1-Story Home
-                </button>
-                <button type="button" id="story2Btn" class="story-btn px-4 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition">
-                  2-Story Home
-                </button>
-              </div>
-            </div>
-
+          <!-- Story Selector -->
+<div>
+  <label class="block text-sm font-bold text-slate-900 mb-2">1. Home Height / Property Type</label>
+  <div class="grid grid-cols-3 gap-2 sm:gap-3">
+    <button type="button" id="story1Btn" class="story-btn px-3 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition">
+      1-Story Home
+    </button>
+    <button type="button" id="story2Btn" class="story-btn px-3 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition">
+      2-Story Home
+    </button>
+    <button type="button" id="storyCommercialBtn" class="story-btn px-3 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition">
+      Commercial
+    </button>
+  </div>
+</div>
             <!-- Services Checkboxes -->
             <div class="space-y-4">
               <label class="block text-sm font-bold text-slate-900">2. Select Services</label>
@@ -787,6 +789,7 @@
       let stories = 1;
       const story1Btn = document.getElementById('story1Btn');
       const story2Btn = document.getElementById('story2Btn');
+      const storyCommercialBtn = document.getElementById('storyCommercialBtn');
       const svcSolar = document.getElementById('svcSolar');
       const svcCritter = document.getElementById('svcCritter');
       const svcPigeon = document.getElementById('svcPigeon');
@@ -794,23 +797,30 @@
       const svcRoofCleaning = document.getElementById('svcRoofCleaning');
       const panelCount = document.getElementById('panelCount');
       const critterFeet = document.getElementById('critterFeet');
+function setStories(num) {
+  stories = num;
+  const activeClass = 'story-btn px-3 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition';
+  const inactiveClass = 'story-btn px-3 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition';
+  story1Btn.className = stories === 1 ? activeClass : inactiveClass;
+  story2Btn.className = stories === 2 ? activeClass : inactiveClass;
+  storyCommercialBtn.className = stories === 'commercial' ? activeClass : inactiveClass;
+  updateCalculator();
+}
 
-      function setStories(num) {
-        stories = num;
-        if (stories === 1) {
-          story1Btn.className = 'story-btn px-4 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition';
-          story2Btn.className = 'story-btn px-4 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition';
-        } else {
-          story2Btn.className = 'story-btn px-4 py-3 rounded-xl border-2 border-baby-600 bg-baby-50 text-baby-800 font-bold text-sm transition';
-          story1Btn.className = 'story-btn px-4 py-3 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-semibold text-sm hover:border-baby-300 transition';
-        }
-        updateCalculator();
-      }
-
-      story1Btn.addEventListener('click', () => setStories(1));
-      story2Btn.addEventListener('click', () => setStories(2));
+story1Btn.addEventListener('click', () => setStories(1));
+story2Btn.addEventListener('click', () => setStories(2));
+storyCommercialBtn.addEventListener('click', () => setStories('commercial'));
+    
 
       function updateCalculator() {
+        if (stories === 'commercial') {
+  document.getElementById('priceSolarLabel').textContent = 'Custom';
+  document.getElementById('priceCritterLabel').textContent = 'Custom';
+  document.getElementById('priceWindowsLabel').textContent = 'Custom';
+  document.getElementById('priceRoofCleaningLabel').textContent = 'Custom';
+  document.getElementById('totalEstimate').textContent = 'Custom Quote';
+  return;
+}
         let total = 0;
 
         // Solar Cleaning
@@ -884,7 +894,7 @@ if (svcCritter.checked) {
           email: document.getElementById('custEmail').value.trim(),
           address: document.getElementById('custAddress').value.trim(),
           slot: document.getElementById('custDate').value || 'Flexible',
-          stories: stories + '-Story',
+         stories: stories === 'commercial' ? 'Commercial' : stories + '-Story',
           services: selectedServices.join(', ') || 'General Inquiry',
           total: document.getElementById('totalEstimate').textContent
         };
