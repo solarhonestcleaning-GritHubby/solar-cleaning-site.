@@ -507,6 +507,17 @@
     <p class="text-xs text-slate-500 mt-0.5">$115 (1-Story) or $165 (2-Story) — cleans only the roof of any bird droppings.</p>
   </div>
 </label>
+              <!-- Non-Invasive Drone Inspection -->
+                <label class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 hover:border-baby-300 cursor-pointer bg-slate-50/50">
+                  <input type="checkbox" id="svcDrone" class="mt-1 w-5 h-5 accent-baby-600 rounded" />
+                  <div class="flex-1">
+                    <div class="flex items-center justify-between">
+                      <span class="font-bold text-slate-900">Non-Invasive Drone Inspection</span>
+                      <span id="priceDroneLabel" class="text-sm font-bold text-baby-700">FREE</span>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-0.5">Valid only in areas where drones can legally fly.</p>
+                  </div>
+                </label>
             </div>
           </div>
 
@@ -772,6 +783,7 @@
           document.getElementById('svcCritter').checked = (svc === 'critter');
           document.getElementById('svcWindows').checked = (svc === 'windows');
           document.getElementById('svcRoofCleaning').checked = (svc === 'roof');
+          document.getElementById('svcDrone').checked = (svc === 'drone');
           updateCalculator();
           showView('quote');
         });
@@ -787,6 +799,7 @@
       const svcPigeon = document.getElementById('svcPigeon');
       const svcWindows = document.getElementById('svcWindows');
       const svcRoofCleaning = document.getElementById('svcRoofCleaning');
+      const svcDrone = document.getElementById('svcDrone');
       const panelCount = document.getElementById('panelCount');
       const critterFeet = document.getElementById('critterFeet');
 function setStories(num) {
@@ -879,6 +892,7 @@ if (svcCritter.checked) {
 }
         if (svcWindows.checked) selectedServices.push('Window Cleaning');
         if (svcRoofCleaning.checked) selectedServices.push('Pigeon Dropping Roof Cleaning');
+        if (svcDrone.checked) selectedServices.push('Non-Invasive Drone Inspection (FREE)');
 
         const payload = {
           name: document.getElementById('custName').value.trim(),
