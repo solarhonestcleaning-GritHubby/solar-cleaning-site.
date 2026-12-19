@@ -486,17 +486,31 @@
   </div>
 </div>
 
-              <!-- Window Cleaning -->
-              <label class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 hover:border-baby-300 cursor-pointer bg-slate-50/50">
-                <input type="checkbox" id="svcWindows" class="mt-1 w-5 h-5 accent-baby-600 rounded" />
-                <div class="flex-1">
-                  <div class="flex items-center justify-between">
-                    <span class="font-bold text-slate-900">Interior &amp; Exterior Window Cleaning</span>
-                    <span id="priceWindowsLabel" class="text-sm font-bold text-baby-700">$0</span>
+             <!-- Window Cleaning -->
+                <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 hover:border-baby-300 bg-slate-50/50">
+                  <input type="checkbox" id="svcWindows" class="mt-1 w-5 h-5 accent-baby-600 rounded cursor-pointer" />
+                  <div class="flex-1">
+                    <label for="svcWindows" class="cursor-pointer block">
+                      <div class="flex items-center justify-between">
+                        <span class="font-bold text-slate-900">Exterior Window Cleaning</span>
+                        <span id="priceWindowsLabel" class="text-sm font-bold text-baby-700">$0</span>
+                      </div>
+                      <p class="text-xs text-slate-500 mt-0.5">$200 (1-Story) or $350 (2-Story) for homes up to 2,000 sq ft. Includes FREE standard window screen cleaning (solar screens not included).</p>
+                    </label>
+                    <div id="interiorWindowsWrap" class="hidden mt-3 pt-3 border-t border-slate-200">
+                      <label class="flex items-start gap-2.5 p-3 rounded-lg bg-white border border-baby-200 cursor-pointer">
+                        <input type="checkbox" id="svcInteriorWindows" class="mt-0.5 w-4 h-4 accent-baby-600 rounded" />
+                        <div class="flex-1">
+                          <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-slate-900">Add Interior Window Cleaning</span>
+                            <span id="priceInteriorWindowsLabel" class="text-xs font-bold text-baby-700">+$75</span>
+                          </div>
+                          <p class="text-[11px] text-slate-500 mt-0.5">+$75 (1-Story) or +$100 (2-Story).</p>
+                        </div>
+                      </label>
+                    </div>
                   </div>
-                  <p class="text-xs text-slate-500 mt-0.5">$200 (1-Story) or $350 (2-Story) for homes up to 2,000 sq ft.</p>
                 </div>
-              </label>
               <!-- Pigeon Dropping Roof Cleaning -->
 <label class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 hover:border-baby-300 cursor-pointer bg-slate-50/50">
   <input type="checkbox" id="svcRoofCleaning" class="mt-1 w-5 h-5 accent-baby-600 rounded" />
@@ -783,6 +797,7 @@
           document.getElementById('svcSolar').checked = (svc === 'solar');
           document.getElementById('svcCritter').checked = (svc === 'critter');
           document.getElementById('svcWindows').checked = (svc === 'windows');
+          document.getElementById('svcInteriorWindows').checked = false;
           document.getElementById('svcRoofCleaning').checked = (svc === 'roof');
           document.getElementById('svcDrone').checked = (svc === 'drone');
           updateCalculator();
@@ -799,6 +814,8 @@
       const svcCritter = document.getElementById('svcCritter');
       const svcPigeon = document.getElementById('svcPigeon');
       const svcWindows = document.getElementById('svcWindows');
+      const svcInteriorWindows = document.getElementById('svcInteriorWindows');
+ const interiorWindowsWrap = document.getElementById('interiorWindowsWrap');
       const svcRoofCleaning = document.getElementById('svcRoofCleaning');
       const svcDrone = document.getElementById('svcDrone');
       const panelCount = document.getElementById('panelCount');
@@ -823,6 +840,8 @@ storyCommercialBtn.addEventListener('click', () => setStories('commercial'));
   document.getElementById('priceSolarLabel').textContent = 'Custom';
   document.getElementById('priceCritterLabel').textContent = 'Custom';
   document.getElementById('priceWindowsLabel').textContent = 'Custom';
+          document.getElementById('priceInteriorWindowsLabel').textContent = 'Custom';
+   interiorWindowsWrap.classList.toggle('hidden', !svcWindows.checked);
   document.getElementById('priceRoofCleaningLabel').textContent = 'Custom';
   document.getElementById('totalEstimate').textContent = 'Custom Quote';
   return;
@@ -855,13 +874,18 @@ if (svcCritter.checked) {
 }
         document.getElementById('priceCritterLabel').textContent = '$' + critterPrice;
 
-        // Windows
-        let windowsPrice = 0;
-        if (svcWindows.checked) {
-          windowsPrice = stories === 1 ? 200 : 350;
-          total += windowsPrice;
-        }
-        document.getElementById('priceWindowsLabel').textContent = '$' + windowsPrice;
+    // Windows
+      interiorWindowsWrap.classList.toggle('hidden', !svcWindows.checked);
+      if (!svcWindows.checked) svcInteriorWindows.checked = false;
+      const interiorPrice = stories === 1 ? 75 : 100;
+      document.getElementById('priceInteriorWindowsLabel').textContent = '+$' + interiorPrice;
+      let windowsPrice = 0;
+      if (svcWindows.checked) {
+        windowsPrice = stories === 1 ? 200 : 350;
+        if (svcInteriorWindows.checked) windowsPrice += interiorPrice;
+        total += windowsPrice;
+      }
+      document.getElementById('priceWindowsLabel').textContent = '$' + windowsPrice;
         // Pigeon Dropping Roof Cleaning
 let roofCleaningPrice = 0;
 if (svcRoofCleaning.checked) {
@@ -873,8 +897,7 @@ document.getElementById('priceRoofCleaningLabel').textContent = '$' + roofCleani
         document.getElementById('totalEstimate').textContent = '$' + total.toLocaleString();
       }
 
-      [svcSolar, svcCritter,svcPigeon, svcWindows, svcRoofCleaning].forEach(el => el.addEventListener('change', updateCalculator));
-      [panelCount, critterFeet].forEach(el => el.addEventListener('input', updateCalculator));
+[svcSolar, svcCritter, svcPigeon, svcWindows, svcInteriorWindows, svcRoofCleaning].forEach(el => el.addEventListener('change', updateCalculator));      [panelCount, critterFeet].forEach(el => el.addEventListener('input', updateCalculator));
       updateCalculator();
 
       // Quote Form Submission (wire your Google Apps Script URL below when ready)
@@ -891,8 +914,9 @@ if (svcCritter.checked) {
   const pigeonNote = svcPigeon.checked ? ' + Pigeon Nest Removal ($75)' : '';
   selectedServices.push(`Critter Guard (${critterFeet.value} ft${pigeonNote})`);
 }
-        if (svcWindows.checked) selectedServices.push('Window Cleaning');
-        if (svcRoofCleaning.checked) selectedServices.push('Pigeon Dropping Roof Cleaning');
+if (svcWindows.checked) {
+        selectedServices.push(svcInteriorWindows.checked ? 'Exterior & Interior Window Cleaning (incl. FREE standard screens)' : 'Exterior Window Cleaning (incl. FREE standard screens)');
+      }        if (svcRoofCleaning.checked) selectedServices.push('Pigeon Dropping Roof Cleaning');
         if (svcDrone.checked) selectedServices.push('Non-Invasive Drone Inspection (FREE)');
 
         const payload = {
